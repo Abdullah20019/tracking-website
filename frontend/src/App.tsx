@@ -877,7 +877,7 @@ function TrackingResultCard({ result, index }: { result: TrackingResult; index: 
           </div>
           <div className="min-w-0">
             <span className="font-mono font-bold text-slate-900 text-lg block break-all">{result.trackingNumber}</span>
-            <span className="text-sm font-bold text-rose-500 uppercase tracking-widest">Tracking error</span>
+            <span className="text-sm font-bold text-rose-500 uppercase tracking-widest">{result.error?.startsWith('No tracking details') ? 'No record found' : 'Tracking error'}</span>
           </div>
         </div>
         <p className="mt-4 text-base font-medium text-rose-500">{result.error || 'Tracking failed.'}</p>
@@ -1235,7 +1235,7 @@ const TrackingPage = () => {
             <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
               <h3 className="text-2xl font-black text-slate-900 font-display">Tracking Results</h3>
               <span className="bg-slate-100 text-slate-600 px-4 py-1.5 rounded-full text-sm font-black uppercase tracking-widest font-display">
-                {results.length} Parcels Found
+                {results.filter(item => item.success).length} of {results.length} found
               </span>
             </div>
             <div className="grid grid-cols-1 gap-4">
