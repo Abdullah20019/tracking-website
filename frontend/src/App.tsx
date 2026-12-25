@@ -1,3 +1,4 @@
+import { FieldGuide } from "./FieldGuide";
 import { answers, scenarios } from "./answers";
 import React from "react";
 import {
@@ -17,7 +18,7 @@ import { Page } from "./pages";
 function Logo() {
   return (
     <a className="logo" href="/">
-      <img src="/mark.svg" alt="" width="38" height="38" />
+      <img src="/paktrack.webp" alt="" width="38" height="38" />
       Pak<b>Track</b>
     </a>
   );
@@ -299,6 +300,7 @@ function Courier({ c }: { c: Carrier }) {
           <a href="#how">How to track</a>
           <a href="#scans">Read the scans</a>
           <a href="#rates">Delivery & rates</a>
+          <a href="#field-guide">Detailed guide</a>
           <a href="#faq">FAQs</a>
         </nav>
         <h2 id="how">{detail.heading}</h2>
@@ -321,6 +323,7 @@ function Courier({ c }: { c: Carrier }) {
           <a href="/delayed-parcel">request a shipment trace</a>. Keep the
           receipt and the last dated scan for your enquiry.
         </p>
+        <FieldGuide name={c.name} />
         <Guides id={c.id} />
         <Safety />
         <FAQ c={c} />

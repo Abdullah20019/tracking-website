@@ -1,0 +1,89 @@
+## Reading an M&P waybill before you track
+
+An M&P booking slip serves several people. The sender needs a record of the service purchased, the sorting team needs a destination and the recipient needs a reference for enquiries. That is why the slip can contain several strings of digits. Identify the consignment number first and compare it with the number in the dispatch message.
+
+For an online order, open the shipping details inside your account with the store. Look for a courier name beside the shipment reference. A number in the subject of an order confirmation may belong to the store. If the dispatch page lists Müller & Phipps but gives you only an invoice, ask the store for the M&P waybill issued at handover.
+
+### When a label has been replaced
+
+A seller can correct a booking before giving it to the courier. A second label might cover part of the first one. If two barcodes are visible, ask the sender which was scanned when the courier collected the parcel. Keep the earlier reference in your notes until you have matched the new one to the correct purchase.
+
+For a return, also check the direction of travel. The original M&P tracking result can show the first delivery while a different waybill records the journey back to the warehouse. A return request number issued by the store may be useful to customer care even when it cannot open the courier history.
+
+## How M&P tracking works for multiple pieces
+
+Think of a small office ordering a printer, an extra tray and a box of supplies. The supplier might pack everything into three cartons and make one booking. Alternatively, it might ship the printer from one warehouse and the supplies from another. Establish which arrangement the supplier used before counting the results on this page.
+
+### One consignment number and several boxes
+
+Look for a piece count on the receipt or packing list. At handover, compare the physical packages with that count. If the labels identify individual pieces, note their markings. A scan against the main consignment may give you a single delivery time without explaining which carton contains each item.
+
+If you expected three pieces but received two, start with the packing list. The supplier may have put two products in the same carton. If an entire box is missing, photograph the labels on those received and ask M&P to check the remaining piece. Contact the seller promptly so they can compare your count with their dispatch record.
+
+### Several waybills for a single invoice
+
+A supplier can give each carton its own CN. Paste the numbers on separate lines in bulk tracking and save the latest location against each item. If two results show delivery and one shows movement, contact the seller about the outstanding carton using its own CN. Quoting just the invoice could lead someone to check a box you already received.
+
+## M&P Same Day, Overnight and Second Day delivery
+
+The service name on the booking slip is the starting point for a delivery estimate. Check the pickup location, destination area and acceptance time before interpreting it. A parcel handed to a courier in the morning can have a different dispatch opportunity from a parcel accepted at the same office near closing.
+
+### Same Day for a time-sensitive handover
+
+Suppose a supplier needs to send a spare part across the city so a workshop can finish a repair. Ask whether both addresses fall within the service area and whether pickup is still available for the requested window. Give the workshop closing time to the booking office. A delivery late in the evening may be of little use even if it happens that day.
+
+### Overnight for another city
+
+Ask which departure the parcel is expected to make and whether the receiving address has delivery on the following working day. Check the latest movement before scheduling a technician or arranging time off work. If a dispatch entry appears late, ask the courier whether the original delivery commitment still applies to this booking.
+
+### Second Day for less urgent items
+
+When comparing Second Day with a faster option, ask which date the counter expects the parcel to arrive. This makes a comparison easier around holidays or weekends. A customer choosing a slower service to save money may still prefer the faster one if the extra day puts delivery after an office closure.
+
+## What an M&P station update tells you
+
+A station name on the history can describe a sorting point serving several areas. Check whether the entry describes receipt, departure or delivery. An arrival in the destination city can precede a local transfer, and the counter closest to the buyer may have no role in that transfer.
+
+For a business park or industrial estate, check that the address includes a unit number and a gate that accepts goods. The main office entrance might handle letters while a separate store receives cartons. Give the sender the approved receiving location and ask whether the courier needs updated directions before another visit.
+
+### An attempted delivery at a staffed building
+
+Check the visitor log or receiving desk for the time of the attempt. Ask whether a guard turned the rider away, whether the parcel required payment or whether the name on the label was unfamiliar. These details help the merchant correct the booking without guessing why the attempt failed.
+
+When you call support, ask for the attempt remark and repeat it back to confirm you understood. If the office is closed on the proposed redelivery day, explain that before agreeing to the visit. Ask for a case number and keep it with the waybill.
+
+## M&P charges for parcels with special handling
+
+Compare the dimensions of the packed item with the size you originally described to the seller. Extra cushioning around an appliance can increase the outer dimensions. Ask which dimensions the counter recorded, whether packing materials were charged separately and whether special handling appears as a separate line on the receipt.
+
+When requesting a quote for a fragile item, describe what is inside and ask whether the service accepts it. Ask which packing method the carrier requires, what declared value options are available and what evidence a damage claim would need. Keep a record of the answer alongside photographs of the sealed box.
+
+### What to retain if a carton is damaged
+
+Take one photograph showing the whole package and another showing the affected corner, seal or opening. Keep the piece label legible. If the item inside has a serial number, compare it privately with the invoice so the seller can identify the correct unit.
+
+Keep the packing material until the party handling the investigation confirms that it can be discarded. Ask who must file the claim and whether the courier needs to inspect the carton. A seller may also require a separate notification through its returns system, so check both deadlines immediately.
+
+## Keeping a shipment register for M&P courier orders
+
+Create one row per waybill with a separate column for pieces. In a batch of eight waybills covering twelve cartons, the tracker should receive eight different numbers. The receiving team still needs to account for twelve physical pieces. Keeping those counts separate avoids reporting four missing tracking results by mistake.
+
+At the end of the day, group the records by next action. Give uncollected items to the dispatch team, unresolved route queries to the person handling courier enquiries and delivery discrepancies to the receiving desk. Record who owns the next action and when the customer should expect a response.
+
+### A sample support message for a missing piece
+
+“Our waybill lists three cartons. We received two at the warehouse on Tuesday afternoon. We have photographs of the labels and a signed receiving note showing two pieces. Please confirm whether the remaining piece has a separate scan and which station can trace it.”
+
+Add the CN through the official support channel. If a colleague takes over the enquiry, include the previous case reference and the time of the last conversation. Keep payment details and unrelated customer records out of the message.
+
+### Roman Urdu help for a partial delivery
+
+“Agar bilty par teen dabbe likhe hain aur do mile hain, dono ke label ki tasveer rakh lein. Seller se packing list mangwa kar saman mila lein. Phir M&P ko consignment number dein aur poochhein ke teesra dabba alag bheja gaya tha ya abhi station par hai.”
+
+When the remaining item arrives, note its actual receipt date and update the person who opened the case. Keep the original note showing the earlier shortage so the record explains why the final count changed.
+
+## Returning equipment to a service centre
+
+Before shipping a device for repair, ask the receiving company for its repair ticket and instructions about batteries, cables and other accessories. Confirm that the courier accepts the proposed contents. Make a private inventory of what went into the box and keep the repair ticket separate from the waybill.
+
+After M&P records delivery, use the handover date to ask the workshop whether the device has been entered into its own system. A repair centre can mark a job pending until someone checks the serial number. When the equipment comes back, request the outward shipment number from the workshop and compare the returned accessories with your original list.

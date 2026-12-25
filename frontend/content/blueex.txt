@@ -1,0 +1,89 @@
+## Choosing the right BlueEx tracking number
+
+Start with the label or dispatch message that names BlueEx. A merchant might use one reference for a sale, another for a payment and a third for the courier. On a printed invoice, look near the delivery information or shipping barcode. On a mobile screen, open the individual package details before copying the value.
+
+The Blue Ex tracking form here recognizes two patterns. For a ten-digit number, type all ten digits together. For a CP reference, include the letters and all twelve digits in the same entry. Spaces added for readability can split one value into two. The examples above deliberately hide several digits and cannot be used to look up a real shipment.
+
+### A printed zero or the letter O?
+
+In the numeric part of the reference, compare any unclear character with the digital dispatch message. If a photograph is too small, ask the merchant to send the number as text. A mobile keyboard can also insert a space after the letters CP. Remove that space before checking the shipment.
+
+If the receipt has a different format, use the original value on the official BlueEx site or ask customer care which reference corresponds to the consignment. Never change the number to fit the example. A valid-looking result for someone else’s parcel could lead you to contact the wrong station or make an unnecessary payment.
+
+## Following a BlueEx order from the store to your door
+
+The time between checkout and the first courier update belongs to several different activities. The seller may be confirming stock, arranging payment or packing the items. Once a label has been created, the seller still needs to make the parcel available for collection. Ask which of these steps is complete if the tracking history appears blank.
+
+### Why the seller says shipped but the courier shows nothing
+
+Consider an online cosmetics store taking orders during a weekend sale. The warehouse prints a batch of labels on Saturday and packs orders in the sequence that stock becomes available. Your email might contain a CN before your bag reaches the pickup area. Ask whether your specific label was scanned or listed on a handover receipt.
+
+If the seller confirms that the parcel left the warehouse, compare the number on the pickup list with the one on your order. Ask whether the item was repacked because of a change in quantity or address. A replacement label can leave an earlier reference in your inbox.
+
+### Reading the first movement
+
+A facility event gives you a starting point for checking the route. Compare the date with the pickup date and look at the origin. A shop selling under a Karachi address might fulfil the order from another warehouse. Check the destination before deciding that an unfamiliar origin means you have the wrong parcel.
+
+For a package travelling between cities, read the newest movement alongside the previous entry. A departure followed by arrival at another hub is a normal sequence. A second entry at the original facility can mean another processing step. Ask for an explanation if the movement contradicts the booked destination or the promised delivery time has passed.
+
+## How to handle a missed BlueEx delivery
+
+Look at the reason attached to the most recent attempt. The correct response depends on whether the courier needed directions, someone to answer the phone or permission to leave the goods with another person. Save the time of the attempt before asking for another visit.
+
+### If a rider cannot find the address
+
+Check whether the label includes the area as well as the street. In cities with several housing schemes, the same street number can appear in more than one phase. Give the merchant the phase, block and a landmark near the actual entrance. Ask whether they have submitted the change against the active shipment.
+
+A workplace may have a separate goods entrance for larger parcels. Check which gate accepts deliveries and when staff are present. Share the relevant instruction through the seller or official support. Avoid leaving directions with an unknown caller who cannot identify the booking.
+
+### If a parcel is marked refused
+
+Ask who was present at the recorded time. A family member may have turned away an unfamiliar package because the store name differed from the label. Confirm the merchant’s dispatch name and COD amount before asking for redelivery. If the label amount is wrong, have the store correct the payment instructions first.
+
+If you did intend to cancel, let the seller know and confirm whether a return is already in progress. Keep the cancellation acknowledgment until the order history reflects the outcome. A repeat attempt can create confusion when the cancellation and dispatch teams act at different times.
+
+## Nudge, Push and other follow-up options
+
+A customer may hear about a Nudge or Push control from an older BlueEx guide. Use only the options available on the official page for your current result. Read the description attached to the control and check whether it requests attention, confirms instructions or schedules a specific action. The words on a button alone cannot guarantee a visit.
+
+### Recording a request without losing the original event
+
+Before submitting a follow-up, make a note of the last scan. After submission, save any acknowledgment and the time you received it. When you check again, compare the new event time with the request time. An attempt from yesterday still appearing on screen does not establish that a new request failed today.
+
+If there is no confirmation, ask official support whether an instruction is already attached to the booking. Provide the number privately and explain what you want changed. A single clear request about collection or a corrected entrance is easier to act on than several different requests submitted close together.
+
+## Checking BlueEx COD orders and exchanges
+
+When a household expects several deliveries, make a private list of the store, item, final amount and last few digits of each CN. The person receiving a package can match the label to the list before paying. Keep the full references in the original messages so you can check a questionable parcel without circulating personal details.
+
+### A prepaid order arrives with a collection amount
+
+Review the invoice for an unpaid shipping balance or a partial deposit. Compare the payment date and transaction reference with the store’s acknowledgment. If the store confirmed full payment, contact it directly and ask why the waybill still requests cash. Do not rely on a promise of a later refund from an unverified phone number.
+
+For a replacement item, confirm how the merchant handles the first payment. A replacement can have its own CN and a separate delivery charge. Ask the store to state the amount due in writing. Keep that message with the new reference so the receiving person can distinguish the replacement from the original order.
+
+### When only part of an order arrives
+
+Compare the contents with the packing slip. A merchant may have split the order because stock came from two locations. Ask whether a second CN exists and which products it covers. If the receipt lists all items in one parcel, keep the wrapping and take photographs showing what arrived.
+
+Give the store the order reference, the courier number and the missing item description. The merchant can investigate a packing error while the courier checks any visible damage or discrepancy at handover. Reporting the entire shipment as missing would obscure the fact that a bag was delivered.
+
+## BlueEx tracking for a small online store
+
+Export active bookings for one pickup day and remove cancelled labels. Check a group of up to twenty numbers at a time. Use the CN to join the results back to your own list. Keep a column for the latest courier event and another for the last contact with the buyer.
+
+When a customer gives a new phone number, record when the correction was submitted and when the courier acknowledged it. If another attempt fails, check whether the new details were available before the rider left. This can distinguish a timing issue from a problem with the address itself.
+
+### Closing the enquiry
+
+Ask the buyer to confirm receipt after a disputed delivery has been resolved. For returned goods, wait for the warehouse to count and inspect the items before updating available stock. Keep the incoming reference if the return travels under a separate number.
+
+A helpful Roman Urdu message for a missed visit is “Rider ki call reh gayi thi. Ab ghar par parcel lene ke liye koi maujood hai. Kya aap bata sakte hain ke dobara delivery ki darkhwast mil gayi hai aur agla update kab aayega?”
+
+Send the message privately through the store or courier support channel. Add the date of the missed visit. If you receive a case reference, keep it until the parcel arrives or the seller confirms the return and any amount that is due back to you.
+
+## Verifying the address on a repeat purchase
+
+A store can keep several addresses in one customer profile. Before requesting a trace for a parcel travelling to the wrong city, open the address saved on that specific order. Changing the default address today may leave the earlier booking untouched.
+
+If the parcel is heading to a previous home, contact the store through its verified account and ask whether the delivery can be stopped. Give the order date and active CN privately. Ask what confirmation the courier needs from the sender and when the change will appear. Wait for an explicit response before assuming that the parcel will be redirected to the new address.

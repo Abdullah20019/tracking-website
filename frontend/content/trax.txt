@@ -1,0 +1,89 @@
+## Which number works on the Sonic tracking page?
+
+A customer ordering from a Pakistani online store can encounter three names before the parcel arrives. The shop name appears on the invoice, Trax or SLG Trax may appear on the shipping message, and the tracking link can open Sonic. Check the shipment reference attached to the dispatch message. That is the reference the public lookup needs.
+
+A shop may also display a merchant order number or a product code beside the item description. If you cannot see a separate courier number, ask the seller for the tracking reference attached to the booking. A useful reply includes the courier, shipment number and the date the parcel was handed over. You can use those details without accessing the store’s shipping account.
+
+### Copying a reference from a screenshot
+
+Zoom in on the shipping label and check the beginning and end of the number. A phone can recognize digits from an image but include the next line or omit a zero. Compare the copied value against the image in groups of three or four digits. Put only the shipment number in the form.
+
+For a purchase from a marketplace, open the details of the individual shipment. One checkout can contain products supplied by several sellers. Select the seller who sent the Trax notification and check the item description before following up on a missing parcel.
+
+## Why a Trax order can appear booked before pickup
+
+A merchant can prepare labels while packing the day’s orders. An order confirmation at eleven in the morning and a courier collection later in the day are separate events. If the public history has only a booking entry, ask whether the specific bag was included in the pickup.
+
+### Checking a sale-day dispatch
+
+Imagine a store packing fifty parcels during a promotion. Forty bags leave with the first pickup. Ten stay behind for a second collection. A notification sent to every buyer at label creation gives all fifty buyers similar information even though the parcels begin moving at different times.
+
+For a buyer, the useful question is “Was my tracking number on the sheet for the completed pickup?” For the merchant, the answer comes from matching the CN on the packed item with the collection record. A total number of orders marked ready in the store dashboard cannot establish which bag went out.
+
+### When the pickup happened but the history is empty
+
+Check the number on the physical label against the message the customer received. A seller may have cancelled an earlier booking to correct the weight or address. If the collected bag carries a replacement CN, the buyer needs that new number. If both references match, ask support to check the pickup record and first sorting event.
+
+## Reading a Trax hold or delivery exception
+
+Open the latest entry and look for a remark alongside the status. A short message about an unavailable recipient, an address issue or a refused delivery changes what the merchant needs to investigate. Keep the wording as displayed. Rephrasing every issue as a delay can hide the reason an order stopped moving.
+
+### The buyer could not be reached
+
+Confirm that the phone on the booking belongs to someone who can answer during the delivery window. A customer who purchased a gift may have supplied their own number while the package is going to a relative. Ask the merchant which number the rider has and whether the contact can be corrected.
+
+If the recipient missed a call, have them confirm their availability with the shop through the original order channel. Ask whether another attempt has been requested and whether it is already assigned. These are separate stages. Wait for a fresh event before assuming a rider is on the way.
+
+### A refusal the buyer disputes
+
+A parcel can be refused at a shared address because nobody recognizes the name of the online shop or knows how much is due. Check who was present at the recorded time and whether a security guard or family member spoke to the rider. Compare the expected payment with the amount on the booking.
+
+Send the merchant a short description of what happened and ask them to review the remark in Sonic. If the buyer still wants delivery, say so explicitly. Ask whether the shipment remains with the local team or has entered the return process. A request made after the return leaves the city may require another booking.
+
+## Managing exchanges and reverse pickups
+
+A customer buying shoes receives the right model in the wrong size. The first tracking history correctly says delivered. The store agrees to collect the pair and send a replacement. From that point, the customer needs to follow two possible movements, one going back to the store and one coming from it.
+
+### Before giving a return to a rider
+
+Check the return instructions in the merchant’s message. Ask whether the return and replacement are supposed to happen together and which accessories belong in the box. Photograph the packed item and retain evidence that it was collected. If you receive a pickup slip, compare its number with the reference supplied by the store.
+
+If the return page still shows a pending request after collection, give the seller the pickup time and reference. Ask them to confirm whether the return was received at a facility or whether only the collection appointment is visible. This helps identify the point at which the record needs correction.
+
+### When the replacement is delayed
+
+Find out which event triggers a replacement under the store’s policy. Some exchanges depend on a warehouse check. Others may be prepared as soon as the pickup is confirmed. A completed return journey can therefore be followed by a period in which no outward shipment exists.
+
+Once the store issues the replacement number, check its destination and first event. If the old address caused the exchange problem, confirm the updated details before the new parcel leaves. Keep the original order ID alongside both shipment references until the exchange is complete.
+
+## A Sonic dispatch check for small sellers
+
+Start with a list containing the order reference, active courier number and expected handover date. Mark any booking that was printed twice or replaced. Remove cancelled labels before pasting the active numbers into PakTrack. Use groups of twenty or fewer and keep the original list available for comparison.
+
+### Triage results by who can act
+
+Give orders with no collection event to the person who prepared the pickup. Ask customer support to check address and availability exceptions directly with the buyers. Send a list of returning parcels to the warehouse so staff can match the goods when they arrive. A single report can serve all three teams if the action column is clear.
+
+For each unresolved order, record the most recent contact time and who needs to respond. An agent starting a later shift should be able to see whether the merchant already sent a correction. This avoids asking the customer to repeat the same information while an earlier request is in progress.
+
+### Delivery records and seller payments
+
+Use the delivery timestamp as one piece of evidence when comparing a COD order with a payment statement. Check the shipment number and the amount due, then review the merchant’s settlement terms. If a shipment was exchanged, verify which booking collected the payment before counting it twice.
+
+Keep any payment query separate from a physical trace. The person checking where the parcel was delivered may need the CN and destination. The person investigating a credit may need the settlement period and transaction reference. Give each team only the information relevant to its enquiry.
+
+## How to describe a stalled Trax delivery
+
+A useful message for a merchant is “My tracking history shows an address issue on Wednesday. I confirmed the block number with your team that afternoon. Can you check whether Sonic shows the correction and whether Trax has scheduled a new attempt?” Include the tracking number in the private message and keep the reply.
+
+In Roman Urdu, you could say, “Maine apna block aur gali ka number seller ko bhej diya tha. Kya rider ko naya pata mil gaya hai? Parcel abhi shehar ke office mein hai ya wapas ja raha hai?”
+
+When support provides a follow-up time, note it with the case reference. Check for a newer scan before contacting them again. If the new event shows return movement, switch the question to when the store expects to receive the parcel and what options remain for reshipment or refund.
+
+If you are ordering for an event, tell the seller the last date the item would still be useful. Ask about cancellation or a local alternative before placing a duplicate order. Two active bookings for the same purchase can otherwise result in two COD deliveries arriving close together.
+
+## Tracking a shipment after the store closes an order
+
+Some buyers lose access to a store tracking button when an order moves to the completed tab. Check the original dispatch message for the reference. If the account has been closed, use the merchant’s official support address and quote the order date and purchase reference to request the shipment number again.
+
+A customer who checked out as a guest may have received updates on a different email address. Search for the store name together with the approximate dispatch date. If the store finds more than one booking, ask which one corresponds to the item in question. This is especially useful for recurring orders where the product name and payment amount stay the same every month.

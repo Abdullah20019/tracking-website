@@ -1,0 +1,79 @@
+## When a TCS tracking number shows no record
+
+Start with the message that gave you the number. A shop might write “your order has shipped” when it prints the label. The next useful piece of information is whether the package actually left the shop. Ask for the pickup date or the receipt from the Express Centre. This helps you decide who can investigate the missing entry.
+
+If you have a paper receipt, read the printed digits below the barcode under good light. Thermal paper fades, especially at the folded edge. Compare the first four and last four digits with the message from the sender. If a digit is unclear, ask the booking party for a fresh copy. Trying adjacent numbers could bring up someone else’s shipment.
+
+### Why the official tracker and PakTrack can disagree
+
+Check the same CN on the official TCS website. If the official result opens but this page reports an error, use the official result for your immediate decision. A connection problem between services can stop an update from reaching PakTrack even when the parcel is moving normally.
+
+If neither service has a record, tell the sender exactly what you entered and when you checked. If the booking party has an acceptance receipt, they can quote the booking centre, date and service when reporting the missing scan. A screenshot of the store checkout alone gives the courier little to search for.
+
+## How to read a TCS shipment history across cities
+
+Imagine a package travelling from Islamabad to Faisalabad. The first entry records acceptance in Islamabad. Another entry mentions a sorting facility, followed by a departure later that night. Read the location beside each event as the place where that action was recorded. Drawing a straight line between those places will not tell you where the vehicle is now.
+
+### Two scans at the same facility
+
+A facility can receive a packet, sort it and prepare it for dispatch. Several entries at the same location can describe different steps. Compare the verbs and timestamps before raising a complaint. An arrival followed by a departure provides more information than two identical arrival entries.
+
+When the latest event repeats the same wording on successive days, look at the service commitment. If the package is due today, ask which delivery station should receive it next. If it is already overdue, ask that station to confirm the last physical scan and open a trace. Save the reference so you can follow up without starting again.
+
+### Out for delivery and scheduled delivery
+
+A planned delivery date tells you when the service expects to finish the journey. An out-for-delivery scan tells you that a local delivery run has begun. Neither gives a precise appointment. If you need to leave home, check whether another person can receive the item and whether the sender placed restrictions on handover.
+
+## Sending certificates, applications and other time-sensitive documents
+
+For a university application, check which date the institution uses to decide whether a submission was on time. Some instructions refer to the day you send the envelope. Others refer to its arrival at a particular desk. Keep a copy of those instructions with your receipt so you know which evidence you need.
+
+Before handing over the envelope, confirm the campus, department and building. A university with multiple campuses may have a central mailroom that distributes incoming packets internally. Include the application reference where the institution requests it. Keep a private copy of the contents and any covering letter.
+
+### The tracker says delivered but the portal is unchanged
+
+Start with the receiving office. Give them the delivery date, approximate time, department name and application reference. Ask them to check the incoming mail register. The person who signed for the outer envelope may work at reception, while the person updating your application works in a different building.
+
+If the deadline is close, send the institution a concise enquiry through its official channel. Include the delivery evidence it asks for. Mask unrelated addresses and personal numbers on the receipt. If the mailroom cannot locate the envelope, ask the sender to obtain the courier’s handover record and compare the building and recipient with the institution’s records.
+
+## Estimating TCS delivery time after a late booking
+
+Consider a business that prints labels at noon and hands parcels to a rider after closing. A buyer sees a tracking number at lunchtime. The package may miss a departure that a parcel dropped at a counter earlier in the afternoon could still catch. Ask which dispatch accepted your shipment and which working day the service counts first.
+
+For a Friday booking, check both ends of the route. The destination station may operate on a day when the receiving office is closed. If someone must sign for a document, ask about the office’s reception hours before requesting another visit. A rider cannot complete a restricted handover at an unattended address.
+
+### Comparing quotes for a light but large parcel
+
+A framed certificate and an envelope can weigh nearly the same while taking up very different amounts of space. Measure the protective outer box after adding corner guards. Give the counter all three dimensions and ask whether the quoted charge uses actual or dimensional weight. Ask about special handling and packaging charges before comparing the result with a standard document quote.
+
+Keep the service description on the quotation. When two prices differ, check the destination area, promised delivery window, collection method and any declared value cover. It is difficult to establish whether an express premium helped if the two quotes cover different routes or pickup arrangements.
+
+## TCS bulk tracking for an office dispatch register
+
+Give each outgoing envelope a row in a private register. Record the internal file reference, intended department, booking date and CN in separate columns. Format the CN column as text before pasting numbers from a spreadsheet, especially if a reference begins with zero. A spreadsheet can silently change how a long number is displayed.
+
+Paste a group of up to twenty distinct CNs into the bulk form. Match the results by number, since some requests finish faster than others. Use a separate column for the latest courier event and another for the action your office needs to take. This lets a colleague see whether a delivered document still needs acknowledgment from the receiving department.
+
+### A practical end-of-day check
+
+Suppose twelve packets went out together. Nine show delivery, two are moving and one produces no record. First compare that missing number with the dispatch list. If it appears twice, locate the unrecorded receipt before contacting TCS. If the list is accurate, ask the booking centre to trace that specific packet while the other two continue through the network.
+
+For a returned document, keep the original CN beside the reason for return. When you send it again, create another entry with the corrected address and new number. That history matters if a department later asks why two booking dates appear for the same file.
+
+## What to say when contacting TCS about a delayed parcel
+
+A useful enquiry gives the agent a single decision to investigate. For example, “My consignment was accepted on Monday for delivery to an office in Multan. The last event shows arrival at the destination facility on Tuesday morning. The office closes at four. Has the packet been assigned to a delivery route, or does the station need instructions from the sender?”
+
+Write down the date of the conversation, the action promised and when to check again. If a different agent handles the next call, start with the existing reference. Ask whether the previous request reached the station rather than opening several unrelated complaints for the same event.
+
+### If the parcel is damaged at handover
+
+Keep the outer packaging, the label and the protective material. Photograph the condition of each before disposing of anything. Tell the booking party which item was affected and whether there was visible damage to the box. Ask TCS and the sender what reporting deadline and evidence apply to the booked service. A delivery scan alone cannot show the condition of the contents.
+
+For goods bought online, check the store’s return process at the same time. You may need to report the issue to the store before the courier finishes its investigation. Keep the order reference for the merchant and the CN for the courier so each party can identify its part of the transaction.
+
+## A short TCS enquiry in Roman Urdu
+
+“Meri shipment ki aakhri entry Lahore ke facility centre ki hai. Kya yeh parcel delivery wale office ko bhej diya gaya hai? Jis daftar mein lifafa pohanchana hai woh shaam chaar baje band ho jata hai. Agar aaj delivery mumkin nahin hai to agli koshish kis din hogi?”
+
+For a document with a strict deadline, replace the sample city and closing time with the actual details from the receipt and receiving office. Ask the agent to explain the difference between an expected arrival at the station and the expected handover at the destination. Write down the answer in those two parts. When advising the recipient, give them the handover estimate and tell them when you will check again if it changes.

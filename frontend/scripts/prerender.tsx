@@ -1,9 +1,10 @@
+import { GuideText } from "../src/FieldGuide";
 import React from "react";
 import { renderToString } from "react-dom/server";
 import fs from "node:fs";
 import { loadEnv } from "vite";
 import App from "../src/App";
-import { site, redirects } from "../src/data";
+import { site, redirects, carriers } from "../src/data";
 import { pages, missing, widget } from "../src/pages";
 import { guides } from "../src/guides";
 const template = fs.readFileSync("dist/index.html", "utf8");
@@ -17,13 +18,21 @@ for (const page of [...pages, missing, widget]) {
   const { path, summary } = page;
   const url = site + path;
   const title = page.title + " | PakTrack";
-  const html = renderToString(<App page={page} />);
+  const courier = carriers.find((c) => c.path === path);
+  const guide = courier
+    ? fs.readFileSync("content/" + courier.id + ".txt", "utf8")
+    : "";
+  const html = renderToString(
+    <GuideText.Provider value={guide}>
+      <App page={page} />
+    </GuideText.Provider>,
+  );
   const data: any[] = [
     {
       "@type": "Organization",
       name: "PakTrack",
       url: site,
-      logo: site + "/mark.svg",
+      logo: site + "/paktrack.webp",
     },
     { "@type": "WebSite", name: "PakTrack", url: site },
     { "@type": "WebPage", name: page.title, url, description: summary },

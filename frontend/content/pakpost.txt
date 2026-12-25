@@ -1,0 +1,77 @@
+## Which Pakistan Post number should you enter?
+
+A Pakistan Post counter receipt can carry several numbers close together. Begin with the line identifying the article or item. A transaction reference can cover the entire counter payment, particularly when you post several letters at once. Each trackable article needs its own reference. Match the destination on the receipt with the addressee before sending anyone a tracking update.
+
+For an international item, a reference may begin with two letters and end with a two-letter country code. Keep both ends. The letters at the end are part of the reference even after the item crosses a border. The code alone cannot tell you which country currently holds the packet. Check the most recent dated event for that.
+
+### Reading an old or faded receipt
+
+If a capital O looks like zero, compare the printed text with a photograph taken when the letter was posted. Ask the booking office whether it can retrieve the article details using the posting date and transaction record. Availability depends on what the office retained. Avoid trying possible combinations because a different valid reference could reveal someone else’s postal history.
+
+When a family member posts documents for you, ask for a cropped photo that shows the service, article number, date and booking office. A picture of the envelope before posting shows the intended address but gives you no evidence of acceptance. Keep both if the documents have a deadline.
+
+## UMS tracking for admission forms and urgent letters
+
+An applicant in Peshawar sends an envelope to an examination board in Islamabad. The receipt says UMS. The board asks for proof that the form went out before its deadline. The earliest booking event and the stamped receipt help answer that question. A later event at the board’s delivery office answers a different question about where the envelope has reached.
+
+If an application portal still says pending after postal delivery, contact the board’s inward mail department. Provide the applicant number, the delivery date and the article reference. Ask whether the packet appears in the receiving register and which department handles the next step. Opening a second postal complaint may be unnecessary if the board already holds the packet.
+
+### When a relative needs to receive the envelope
+
+Ask the delivery office what the particular service allows. A document addressed to a named person can carry specific handover instructions. Before sending someone to a counter, confirm whether the addressee must attend, which identification is accepted and whether written authority is sufficient. Do not send scans of identity documents to a mobile number supplied by an unsolicited caller.
+
+## GPO tracking and the route between mail offices
+
+GPO stands for General Post Office. A large city can have a GPO, several delivery offices and a separate sorting operation. An item booked at a GPO in one city may go through a district mail office before reaching a smaller post office near the recipient. The name of a city in a tracking row does not automatically identify the collection counter.
+
+### Follow the office names in a dispatch entry
+
+Read the words immediately before and after each office name. In a dispatch from Lahore to another district, Lahore is the point of departure. The destination named on that line is where the bag is being sent. Look for a later receipt or processing entry before telling the recipient it has arrived there.
+
+If the destination is a village, the final office shown may serve several surrounding localities. Have the village, tehsil, district and postcode available when asking which delivery beat covers the address. Ask whether the item has entered that beat or remains at the office. This is more useful than travelling to the first large city listed in the history.
+
+### Understanding a return journey
+
+An entry sending the item back toward the booking district deserves attention, especially after an unsuccessful delivery. Check the preceding events for a reason. An incomplete address, a transfer to a different delivery office and a return to the sender can all produce unexpected place names. Ask the last office to explain the movement before posting replacement documents.
+
+## Registered post, VPL and international mail
+
+For a registered letter, save the registration slip even after a successful lookup. If the recipient needs written acknowledgment for a legal or administrative purpose, ask the booking office what evidence is available for the service purchased. A screenshot can document what you saw online, but the receiving institution decides which form of proof it accepts.
+
+A VPL reference may appear on a value-payable letter. Check the sender and expected collection amount through a channel you already trust. Ask the post office to explain any amount due on receipt. Someone quoting a valid article ID in a payment message has not proved that they are collecting money on behalf of Pakistan Post.
+
+### When the destination country has more recent information
+
+Try the official postal service in the receiving country with the same international number. An outward exchange office can show dispatch while the destination has already recorded an import event. Compare the wording and local dates carefully. Tracking systems can publish updates at different times and the same transfer can appear under different names.
+
+If customs requests documents, check the reference against the official notice. Ask which authority needs the invoice and how to submit it securely. Keep a copy of the submission confirmation. The sender can help by supplying the original invoice and a clear description of the contents. Avoid sending payment details through a link in a forwarded message.
+
+## When EMTTS tracking stops updating
+
+First decide which event you expected to see. If the receipt shows booking but the online record is empty, start at the posting counter. If dispatch is visible but the receiving office has no entry, quote both offices and the exact dispatch date. If an attempt is visible, contact the local delivery office while there is still time to arrange collection.
+
+### What to include in a postal enquiry
+
+Write a short chronology in order of date. Begin with the service and office of posting. Copy the last full event, including the office names and any bag reference. Add the destination locality and the specific question you want answered. Keep the article number in the subject of a private complaint so that replies remain easy to find.
+
+For example, “My registered letter was accepted at the booking office on Monday. On Tuesday it was dispatched to the destination district. The recipient has checked with the local office and no collection notice has arrived. Can you confirm which office received the bag and whether the letter has been assigned for delivery?”
+
+Keep the complaint acknowledgment alongside the receipt. Ask when the next response is expected and whether there is a time limit for a formal claim. If you later receive the article, update the office handling the enquiry. For a damaged delivery, retain the wrapper and photograph the label before the packaging is discarded.
+
+## Sending several articles from one counter
+
+A small business might post five registered letters and two urgent packets in the same visit. Enter the seven article references in separate rows. Check that your list contains seven different values. If two rows are identical, compare them with the original slips before sending status messages to customers.
+
+When the results return, match each row to the article ID rather than the order in which the cards appear. Record the last office and the date next to the intended recipient in a private register. If a single item stalls, ask about that article specifically. A common payment receipt does not mean every item travelled in the same bag.
+
+### A quick check in Roman Urdu
+
+Raseed par article number dekhein aur shuru ke haroof bhi saath likhein. Agar tracking mein sirf bag ki rawangi nazar aa rahi hai, to aglay daftar ki entry dekhein. Daftar jaane se pehle phone par tasdeeq kar lein ke khat ya parcel wahan maujood hai aur kis waqt mil sakta hai.
+
+If you are helping a relative who cannot read the full tracking screen, share the last confirmed office and what they need to do next. Leave out the full article number when discussing the delivery in a family group. A private call is usually enough to arrange a visit or confirm receipt.
+
+## Checking delivery of a money-related document
+
+If a bank or government office sends a letter through the post, ask which information it needs to locate the dispatch. The institution may use an internal reference that differs from the article ID. Keep that internal reference for the issuing department and request the postal identifier separately.
+
+When the letter arrives, compare the addressee with the intended recipient before opening it. If it belongs to someone else, contact the delivery office about the mistaken handover. If the envelope is addressed to you but the expected document is missing, report that directly to the issuer. In either situation, keep account numbers and any confidential contents out of a general tracking enquiry. The date, article ID and delivery office are a practical starting point.

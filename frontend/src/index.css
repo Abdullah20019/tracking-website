@@ -646,3 +646,25 @@ footer .wrap div {
     padding: 10px;
   }
 }
+#field-guide nav {
+  display: grid;
+  gap: 10px;
+  background: var(--mist);
+  padding: 22px 26px;
+  border-radius: 16px;
+  margin: 32px auto;
+}
+#field-guide h3 {
+  margin: 30px 0 12px;
+  letter-spacing: -0.02em;
+  font-size: 21px;
+  line-height: 1.4;
+}
+#field-guide article {
+  max-width: 74ch;
+}
+#field-guide h2,
+#field-guide,
+#track {
+  scroll-margin-top: 24px;
+}

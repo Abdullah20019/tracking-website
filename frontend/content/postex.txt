@@ -1,0 +1,89 @@
+## How to check a PostEx shipment after placing an online order
+
+Start with the dispatch confirmation from the store. A checkout email normally tells you what you bought and how much you agreed to pay. A courier message identifies the physical package carrying the goods. The two can arrive hours or days apart, especially when an item is made to order or waiting for stock.
+
+Open the purchase in the store account and look for a shipment reference next to PostEx. If the store supplies a tracking link without an obvious number, use its order help channel to request the reference in plain text. This is safer than copying an entire URL into a form that expects digits.
+
+### Why a paid order can still have no tracking history
+
+A payment receipt shows that money moved or that the store accepted an order. The first courier event depends on a booking and the information available from the carrier. Ask the merchant when the item is expected to leave the warehouse and whether the tracking number has already been assigned.
+
+If the shop confirms pickup but there is still no record, ask the dispatch team to read the number from the collection list. Compare it with the message sent to you. A cancelled booking can leave an old link in the store’s automated email even after a fresh label is attached to the parcel.
+
+## Call Courier tracking for an existing booking
+
+Some buyers have a receipt mentioning Call Courier and a later message directing them to PostEx. The critical detail is which system holds the current shipment. Ask the seller for the carrier and reference recorded on the pickup date. If the dispatch was moved to PostEx, use the reference confirmed for that shipment.
+
+### What to do with an older Call Courier number
+
+Keep a copy of the original receipt. If the seller supplied a new number, record both values alongside the same store order ID. This lets the seller locate the earlier transaction if a return, delivery dispute or refund refers to the previous booking.
+
+Do not remove a prefix, add zeros or shorten a number simply to fit a public lookup field. If your receipt falls outside the format accepted here, present it to the merchant or official support team. Ask whether the historical record can be located and which reference they need to do that.
+
+### A store changes carrier partway through an order
+
+Imagine the seller creates a label, cancels it because the delivery city needs correction and books the parcel again. The store page might display the original link while the dispatch message carries the replacement. Confirm which number appears on the package that actually left the warehouse. Check the date and destination before treating any scan as an update for your current purchase.
+
+## PostEx delivery under review and other exceptions
+
+A review message can appear after the expected delivery window. Read the entry immediately before it and look for a timestamp, location or attempt remark. This context helps distinguish a question about delivery instructions from a question about whether the courier reached the address.
+
+### The buyer was available but the order is under review
+
+Check the contact number and the building entrance printed on the order. In a large apartment complex, a rider may reach the main gate without being able to reach the correct block. Ask the merchant to verify the recorded attempt reason and whether additional directions were requested.
+
+Send a short correction that can be read quickly on a phone. Include the block, entrance or nearby landmark that removes ambiguity. Ask the merchant to confirm when the correction has been submitted and whether a new delivery run has been assigned. Avoid sending the same address repeatedly through unrelated social media accounts.
+
+### The parcel appears to be returning
+
+Look for an explicit movement toward the shipper. A request to return an item and a scan confirming that it reached the warehouse can occur on different days. Ask the seller which event starts the refund or replacement process. Save the event the store asks for and follow its published dispute deadline.
+
+When the item was prepaid, keep your original payment confirmation. When it was an unpaid COD order, tell the store if you still want the goods. Agree on the new shipping charge, if any, before a second booking is created.
+
+## Checking a PostEx cash on delivery amount
+
+Read the invoice from the bottom up. Find the total due after discounts, then check whether delivery was already included. Subtract any advance the store has acknowledged. Compare the remaining balance with the collection amount on the shipment. If the figures differ, contact the merchant before paying.
+
+### An example with a discount and advance
+
+Suppose the listed price is Rs 5,000. A voucher reduces it by Rs 500, shipping adds Rs 200 and the store has already received Rs 1,000. The remaining balance is Rs 3,700. If a rider asks for Rs 4,700, the difference is exactly the advance. Ask the store to check whether that payment was applied to the courier booking.
+
+If a purchase arrives in two packages, ask for the amount due on each CN. A seller might place the whole remaining balance on the first parcel or divide it between both. Record which payment you made and save the corresponding receipt. An identical order number on two bags does not tell you how the collection was allocated.
+
+### QR payments and Raast at the door
+
+If a merchant offers a Raast QR payment option, confirm that the method is authorized for your order. Open your own banking app and check the beneficiary and amount on its confirmation screen. If the name is unfamiliar, pause and verify it with the store through a contact you already know.
+
+Keep control of your phone and enter credentials privately. No courier needs to hear your banking PIN. If a transaction remains pending, note the transaction ID and check your account before paying again. A parcel tracking result cannot establish whether a bank transfer succeeded.
+
+## PostEx delivery charges for online sellers
+
+The official price tool asks for route and weight. Weigh the item after packing and select the actual dispatch city. A store based in Islamabad might ship stock from a warehouse in Lahore. Pricing the order from the registered office could give the buyer a misleading estimate.
+
+For a fair comparison, check whether the quoted amount covers pickup, COD handling, taxes and returns. Record the account type or service used to generate the estimate. A public quote can differ from an agreed merchant rate, so keep the applicable terms with the invoice when investigating a difference.
+
+### Reconciling a delivery with a settlement statement
+
+Make a row for each CN and include the store order ID, amount expected, delivery date and transaction reference. Use the agreed settlement schedule when checking credits. If your agreement includes an advance, identify it separately before comparing a later payment with the full order value.
+
+For an exchange, check whether the replacement collected additional money. If it carried no balance, a second delivery event should not create a second payment expectation. For a partial return, keep the refund record alongside the original collection so your sales report explains the final amount retained.
+
+## A practical PostEx bulk tracking check
+
+Group today’s orders by pickup date. Enter up to twenty references together, then compare the results with the dispatch list. Assign an owner to each exception. The packing team can confirm an uncollected bag, customer care can correct directions and the finance team can investigate a payment that appears on the wrong order.
+
+If several shipments have no public history, check whether they came from one pickup batch. Ask the person who handed over that batch to compare the receipt with the export. If only one result is missing, check that particular row for a typing error or replacement booking before raising a wider issue.
+
+### Asking the seller for a precise update
+
+“Tracking mein delivery under review aa raha hai. Maine order ki raqam aur pata dobara check kar liya hai. Kya aap rider ki aakhri report dekh kar bata sakte hain ke dobara delivery hogi ya parcel wapas ja raha hai?”
+
+Keep the conversation in the original order channel. If the seller confirms a repeat attempt, make sure the recipient knows the expected amount and which parcel to accept. If the seller confirms a return instead, ask when the next update will be available and keep that reply with your order record.
+
+For an unresolved issue, give official support the CN, latest scan and merchant response. A concise chronology helps the agent identify the outstanding action without asking you to forward an entire conversation containing private payment details.
+
+## Handling an order delivered to a workplace
+
+Before a COD shipment goes to an office, confirm whether the reception desk is allowed to handle money. A building may accept prepaid mail but refuse parcels requiring cash. Give the seller a contact who can come to the entrance during the expected delivery window.
+
+If the buyer works a different shift, ask whether a colleague can accept the order under the merchant’s instructions. Share only the merchant name, expected amount and the information needed to recognize the parcel. After the handover, ask for the receipt and update the person responsible for the purchase. For a business expense, keep the merchant’s invoice alongside the payment record because the courier event does not itemize the goods.

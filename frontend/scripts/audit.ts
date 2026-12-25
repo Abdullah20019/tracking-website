@@ -23,6 +23,21 @@ for (const { path } of pages) {
     html.match(/application\/ld\+json">(.+?)<\/script>/)![1],
   );
   if (carriers.some((c) => c.path === path)) {
+    const article = html
+      .split("<main>")[1]
+      .split("</main>")[0]
+      .replace(/<(nav|form)\b[^>]*>[\s\S]*?<\/\1>/g, " ")
+      .replace(/<section id="couriers">[\s\S]*?<\/section>/g, " ")
+      .replace(/<[^>]*>|&(?:amp|quot|#x27);/g, " ");
+    const count =
+      article.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
+    console.log(path, count, "words");
+    assert(
+      count >= 2000 && count <= 2500,
+      path + " outside editorial word range",
+    );
+    assert(html.includes('id="field-guide"'));
+    assert(html.includes("/paktrack.webp"));
     const faq = data["@graph"].find(
       (x: Record<string, string>) => x["@type"] === "FAQPage",
     );

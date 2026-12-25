@@ -1,0 +1,83 @@
+## How to match a Leopards tracking number to your order
+
+A clothing shop may send a confirmation through its website, a payment acknowledgment through your bank and a shipping message through a courier. Keep the three references separate. Use the store order number for changes to the purchase, the transaction reference for a payment dispute and the Leopards consignment number for the parcel journey.
+
+On a printed slip, look beside the shipping barcode. On a phone, expand the entire dispatch message before copying. A line break can separate a letter prefix from the digits. If you paste two fragments with a space, the tracker may read them as two shipments. Compare your entry with the printed CN before sending it.
+
+### When a merchant changes couriers
+
+A shop can initially book with one provider and later give the parcel to a different rider. If the shipping message names Leopards but the latest label belongs to another service, ask which booking was collected. Request the reference for the physical handover. A cancelled label can remain in an order history long after the replacement shipment starts moving.
+
+For a preordered product, make sure the dispatch message refers to the item you are waiting for. Merchants sometimes send available stock first. Check the item list in the original email and ask the store to map each remaining product to a specific consignment number.
+
+## Leopards delivery status after pickup
+
+The first useful question is whether an event describes an electronic booking or a movement of goods. A booking tells you a shipment record exists. A collection or facility scan gives you a place and time to use when checking progress. If the shop says a rider collected your order, ask which day the collection took place.
+
+### When a parcel moves through another city
+
+Consider a parcel sent from a small town near Lahore to a buyer outside Islamabad. The history may mention a larger sorting city before it names the buyer’s district. Compare the destination field on the waybill with the intended district. An intermediate station can be reasonable even if it appears to take the parcel away from the shortest road route.
+
+A wrong destination printed on the label is more urgent. Ask the store to check the city it selected during booking. A correct street address typed into the notes may still be attached to an incorrect delivery zone. Request confirmation that the courier accepted the correction before waiting for a new attempt.
+
+### If the parcel is out for delivery
+
+Keep the phone on the booking available and check whether the building admits riders. In an apartment block, agree with reception where a parcel can be handed over. If the delivery requires cash, tell anyone receiving on your behalf the exact amount and which store sent it. Ask them to verify the name on the label before accepting.
+
+If the day ends without a visit, look for a later attempt remark. Note the time you last checked and whether there was a missed call. The next useful question for Leopards is whether the shipment remains on a local route, has gone back to the station or needs instructions from the merchant.
+
+## What to do after an unsuccessful delivery attempt
+
+An attempt marked “consignee unavailable” and a remark about an incomplete address need different responses. For the first, establish whether the rider could reach the number on the shipment. For the second, confirm the exact address fields the shop entered. A new attempt with unchanged information can lead to the same problem again.
+
+### Address corrections for flats, offices and gated streets
+
+Give the merchant the smallest correction needed. For example, “The street is correct. Please add Block C, second floor and the entrance beside the pharmacy.” Ask whether the corrected instructions will be visible to the delivery team. Avoid sending a full identity document when a building name is all that is missing.
+
+For an office, provide the hours when reception accepts parcels. Check whether reception can make a COD payment or only receive prepaid shipments. A parcel returned because nobody at the desk could pay needs a different arrangement from one delayed by a closed gate.
+
+### Collection from a Leopards branch
+
+Use the branch locator to identify nearby offices, then call the helpline to find the station responsible for your CN. A nearby retail counter might handle new bookings while another facility holds undelivered shipments. Confirm the exact address, collection deadline, available payment methods and required identification before leaving home.
+
+If the status already mentions return, ask whether the shipment is still physically at the destination station. The merchant may need to authorize another attempt. If the parcel has left for the sender, ask the store when it will decide between a replacement and a refund.
+
+## Checking Leopards cash on delivery orders
+
+At the door, compare the courier reference, seller name and amount with the order record. Some online stores trade under a brand name but book shipments under a distributor. If you do not recognize the sender, contact the store from the original order confirmation. A caller who knows your name and address may still have the wrong parcel.
+
+### When the amount differs from checkout
+
+Suppose the checkout total was Rs 4,500 and you paid Rs 1,000 in advance. The remaining amount would be Rs 3,500 if the original total already included delivery and there were no later changes. If the label asks for the full amount, show the advance payment record to the store and ask it to confirm the amount due against that CN.
+
+A rider may have to collect the value printed on the booking. Ask the merchant whether the collection amount can be amended while the shipment is out for delivery. Avoid paying twice on the strength of an informal promise that someone will arrange a refund later.
+
+### Clothing exchanges and replacement parcels
+
+Keep the delivery record for the first order, the pickup receipt for the return and the dispatch message for the replacement. The first tracking result may continue to say delivered even after the item has been collected for exchange. Use the return reference to establish when the store received the original item.
+
+If the seller promises a size exchange at the door, confirm which package should be handed back and whether the rider is authorized to collect it. Request evidence of collection before releasing the return. A delivery confirmation for the new garment may not include the reference for the item you gave back.
+
+## A Leopards bulk tracking routine for online sellers
+
+Start with the day’s pickup sheet. Remove cancelled bookings and group active shipments by collection date. Keep the store order ID in a separate column so that staff can find the buyer without sharing an entire customer export. Paste only the relevant CNs into the bulk form.
+
+Check the exception cases first. An incomplete address may be correctable today. A return moving back to the warehouse needs someone to receive and inspect it. A delivered parcel with an unresolved payment requires a check against the merchant settlement report. Treating all three as delayed shipments gives the wrong task to the person following up.
+
+### Reconciling a batch of ten orders
+
+Imagine seven parcels show delivered, one has a failed attempt, one is on its way back and one is missing from the results. Compare the last number with the pickup sheet before reporting loss. Contact the buyer on the failed attempt to confirm availability. Give the warehouse the returning CN so it can match the incoming item to the order.
+
+For the seven deliveries, record the COD amount expected on each and check the applicable settlement period. A delivery timestamp is useful for matching orders but does not establish the amount credited to a seller. Keep the payment report and delivery record together if a reconciliation question arises.
+
+## Asking for help in Roman Urdu
+
+“Mera Leopards parcel kal delivery ke liye nikla tha. Tracking mein ab dobara office ka naam aa raha hai. Kya aap bata sakte hain ke parcel kis branch mein hai aur dobara delivery ke liye seller ki ijazat chahiye ya nahin?”
+
+Use that question when the parcel appears to have gone back to a station after a delivery run. Have the CN ready for the agent and ask for a complaint reference before ending the call. Send the reference privately to the merchant so that both you and the person who booked the shipment can follow the same request.
+
+## Checking a gift order sent to another household
+
+Ask the store which sender name will appear on the outer bag. A buyer sending a surprise gift can tell the recipient to expect a prepaid parcel from that business without revealing the contents. Confirm that the recipient’s phone, rather than the purchaser’s old delivery number, is attached to the shipment.
+
+If the tracking history changes to delivered, check with the person who actually accepted the bag. For a shared building, ask the reception desk to look at the handover time before calling the seller. If the recipient is away, keep the gift invoice and courier reference together until they confirm that the correct package arrived. Request a trace promptly if nobody at the address recognizes the delivery.
