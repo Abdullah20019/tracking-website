@@ -43,6 +43,6 @@ From frontend, run `npm ci`, `node --test worker.test.js` and `npm run build:pag
 with the public VITE variables above set at build time. Deploy with
 `npx wrangler pages deploy dist --project-name paktrack-xyz --branch main`.
 Direct Upload requires a new deployment after changes.
-Set BACKEND_BASE_URL as a Pages runtime variable if the API moves.
-Set BACKEND_SHARED_SECRET as an encrypted Pages secret matching FastAPI before deploying.
-Verify /api/couriers and a known shipment through /api/track before moving DNS.
+Bind TRACKING to the private paktrack-api service in Pages production and preview settings.
+The binding takes priority over the legacy BACKEND_BASE_URL fallback.
+Verify /api/health, /api/couriers and a known shipment before moving DNS.

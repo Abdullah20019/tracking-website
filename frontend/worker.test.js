@@ -11,7 +11,7 @@ for (const route of ['track', 'bulk-track', 'couriers']) {
       BACKEND_SHARED_SECRET: 'test',
     })
     const [url, options] = upstream.mock.calls[0].arguments
-    assert.equal(url.href, 'https://api.paktrack.xyz/' + route)
+    assert.equal(new URL(url).href, 'https://api.paktrack.xyz/' + route)
     assert.equal(options.headers.get('X-Shared-Secret'), 'test')
     assert.equal(options.method, method)
     assert.equal(options.body, body)

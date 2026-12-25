@@ -1,4 +1,5 @@
 const methods = new Map([
+  ['/api/health', 'GET'],
   ['/api/couriers', 'GET'],
   ['/api/track', 'POST'],
   ['/api/bulk-track', 'POST'],
@@ -14,6 +15,10 @@ export default {
     })
     if (!method) return error(404, 'Unknown endpoint.')
     if (method !== request.method) return error(405, 'Method not allowed.')
+    if (method === 'POST' && request.headers.get('Origin') && request.headers.get('Origin') !== new URL(request.url).origin) {
+      return error(403, 'Invalid origin.')
+    }
+    if (Number(request.headers.get('Content-Length')) > 8192) return error(413, 'Request too large.')
     const headers = new Headers({ Accept: 'application/json' })
     if (env.BACKEND_SHARED_SECRET) headers.set('X-Shared-Secret', env.BACKEND_SHARED_SECRET)
     if (request.headers.has('Origin')) headers.set('Origin', request.headers.get('Origin'))
@@ -28,7 +33,10 @@ export default {
     }
     try {
       const base = env.BACKEND_BASE_URL || 'https://api.paktrack.xyz'
-      const response = await fetch(new URL(pathname.slice(4), base), {
+      const ip = request.headers.get('CF-Connecting-IP')
+      if (ip && env.TRACKING) headers.set('X-Client-IP', ip)
+      const send = env.TRACKING ? env.TRACKING.fetch.bind(env.TRACKING) : fetch
+      const response = await send(new URL(pathname.slice(4), base).href, {
         method, headers, body, redirect: 'error', signal: AbortSignal.timeout(15000),
       })
       return Response.json(await response.json(), {
