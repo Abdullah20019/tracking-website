@@ -1,56 +1,18 @@
-const DEFAULT_TIMEOUT_MS = 15000;
-
-function getBackendBaseUrl() {
-  const value = process.env.BACKEND_BASE_URL?.replace(/\/$/, '');
-  if (!value) {
-    throw new Error('BACKEND_BASE_URL is not configured.');
-  }
-  return value;
-}
-
-function buildBackendHeaders(contentType) {
-  const headers = {
-    Accept: 'application/json',
-  };
-
-  if (contentType) {
-    headers['Content-Type'] = contentType;
-  }
-
-  if (process.env.BACKEND_SHARED_SECRET) {
-    headers['X-Shared-Secret'] = process.env.BACKEND_SHARED_SECRET;
-  }
-
-  return headers;
-}
-
+// Keep the existing domain working until DNS moves to Cloudflare.
 export async function proxyJson(req, res, path, method) {
-  if (req.method !== method) {
-    res.status(405).json({ detail: 'Method not allowed.' });
-    return;
-  }
-
+  if (req.method !== method) return res.status(405).json({ detail: 'Method not allowed.' })
+  res.setHeader('Cache-Control', 'no-store')
   try {
-    const backendUrl = `${getBackendBaseUrl()}${path}`;
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), DEFAULT_TIMEOUT_MS);
-
-    const response = await fetch(backendUrl, {
+    const response = await fetch('https://paktrack-xyz.pages.dev/api' + path, {
       method,
-      headers: buildBackendHeaders(method === 'GET' ? undefined : 'application/json'),
+      headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
       body: method === 'GET' ? undefined : JSON.stringify(req.body ?? {}),
-      signal: controller.signal,
-    });
-
-    clearTimeout(timeout);
-
-    const text = await response.text();
-    const contentType = response.headers.get('content-type') || 'application/json; charset=utf-8';
-
-    res.setHeader('Cache-Control', 'no-store');
-    res.setHeader('Content-Type', contentType);
-    res.status(response.status).send(text);
+      redirect: 'error',
+      signal: AbortSignal.timeout(18000),
+    })
+    const data = await response.json()
+    return res.status(response.status).json(data)
   } catch {
-    res.status(502).json({ detail: 'Unable to reach the tracking service right now.' });
+    return res.status(502).json({ detail: 'Unable to reach the tracking service right now.' })
   }
 }
