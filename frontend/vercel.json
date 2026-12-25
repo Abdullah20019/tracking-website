@@ -1,11 +1,61 @@
 {
-  "routes": [
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
     {
-      "handle": "filesystem"
+      "source": "/mp-tracking",
+      "destination": "/m-and-p-tracking",
+      "permanent": true
     },
     {
-      "src": "/.*",
-      "dest": "/index.html"
+      "source": "/blog/m-and-p-tracking-guide",
+      "destination": "/m-and-p-tracking",
+      "permanent": true
+    },
+    {
+      "source": "/call-courier-tracking",
+      "destination": "/postex-tracking",
+      "permanent": true
+    },
+    {
+      "source": "/blog/tcs-tracking-guide-pakistan",
+      "destination": "/tcs-tracking",
+      "permanent": true
+    },
+    {
+      "source": "/blog/leopard-tracking-guide-pakistan",
+      "destination": "/leopards-tracking",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pakistan-post-tracking-guide-ums-gpo",
+      "destination": "/pakistan-post-tracking",
+      "permanent": true
+    },
+    {
+      "source": "/blog/m-and-p-tracking-guide-pakistan",
+      "destination": "/m-and-p-tracking",
+      "permanent": true
+    },
+    {
+      "source": "/blog/trax-tracking-guide-pakistan",
+      "destination": "/trax-tracking",
+      "permanent": true
+    },
+    {
+      "source": "/blog/daewoo-tracking-guide-pakistan",
+      "destination": "/daewoo-tracking",
+      "permanent": true
+    },
+    {
+      "source": "/blog/postex-tracking-guide-pakistan",
+      "destination": "/postex-tracking",
+      "permanent": true
+    },
+    {
+      "source": "/blog/blueex-tracking-guide-pakistan",
+      "destination": "/blueex-tracking",
+      "permanent": true
     }
   ]
 }

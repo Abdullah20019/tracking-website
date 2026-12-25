@@ -1,0 +1,48 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import { pages } from "../src/pages";
+import { site, redirects } from "../src/data";
+const map = fs.readFileSync("dist/sitemap.xml", "utf8");
+const paths = new Set(pages.map((x) => x.path));
+assert.equal(paths.size, pages.length);
+assert.equal(new Set(pages.map((x) => x.title)).size, pages.length);
+assert.equal(new Set(pages.map((x) => x.summary)).size, pages.length);
+const dests = new Set<string>();
+for (const { path } of pages) {
+  const html = fs.readFileSync(
+    "dist/" + (path === "/" ? "index" : path.slice(1)) + ".html",
+    "utf8",
+  );
+  assert.equal(html.match(/<h1[ >]/g)?.length, 1, path);
+  assert.equal(html.match(/rel="canonical"/g)?.length, 1, path);
+  assert(html.includes('rel="canonical" href="' + site + path + '"'), path);
+  assert(html.includes('<meta name="description" content="'));
+  assert(!html.includes("paktrack.pk"));
+  assert(map.includes("<loc>" + site + path + "</loc>"));
+  JSON.parse(html.match(/application\/ld\+json">(.+?)<\/script>/)![1]);
+  for (const [, link] of html.matchAll(/(?:href|src)="(\/[^"#]*)/g)) {
+    assert(
+      paths.has(link) || fs.existsSync("dist" + link),
+      path + " -> " + link,
+    );
+    dests.add(link);
+  }
+}
+for (const path of paths) assert(dests.has(path), "Orphan: " + path);
+for (const [from, to] of Object.entries(redirects)) {
+  assert(!paths.has(from) && paths.has(to));
+  assert(
+    fs
+      .readFileSync("dist/_redirects", "utf8")
+      .includes(from + " " + to + " 301"),
+  );
+}
+assert(!map.includes("/widget<") && !map.includes("/404<"));
+assert(fs.readFileSync("dist/404.html", "utf8").includes("noindex"));
+console.log(
+  "Validated",
+  paths.size,
+  "indexable pages and",
+  Object.keys(redirects).length,
+  "redirects",
+);

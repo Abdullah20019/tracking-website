@@ -1,48 +1,19 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# PakTrack
 
-# PakTrack Vite Frontend
+Run the following commands from frontend with Node 22 or newer.
 
-This is now the active frontend theme for the courier tracking platform. It uses the original Vite design and now calls same-origin `/api/*` routes, with:
-- a Vite dev proxy in local development
-- Cloudflare Pages Worker in the Pages build and Vercel functions for rollback
+- Install locked packages with `npm ci`.
+- For local development copy .env.example to .env.local, provide a compatible backend for the development proxy, and run `npm run dev`.
+- Run `npm run lint && npm run build && npm test` to check types, prerender the site and audit all indexable pages.
+- For Cloudflare run `npm run build:pages` and deploy dist with `npx wrangler pages deploy dist --project-name paktrack-xyz --branch seo-revival`. Set TRACKING to the private paktrack-api service in preview and production settings. Preview hosts return X-Robots-Tag noindex.
+- Vercel serves the canonical host www.paktrack.xyz with the frontend root and existing api functions. Vercel proxies through the production Pages deployment. Keep both on the same release. Never put a shipment number or Web Track ID in a URL.
 
-## Run locally
+## Release
 
-Prerequisites:
-- Node.js
-- Running FastAPI backend at `http://127.0.0.1:8000` or another configured URL
+Configure the existing VITE_GA_MEASUREMENT_ID and optional VITE_GOOGLE_SITE_VERIFICATION at build time. Analytics is opt-in on www only. Page location excludes query strings and fragments. Events include tracking_started, tracking_success, tracking_empty, tracking_error and official_fallback. The courier ID is the only custom event parameter.
 
-1. Install dependencies:
-   `npm install`
-2. Create `.env` from `.env.example`
-3. Set:
-   `VITE_API_BASE_URL=http://127.0.0.1:8000`
-   `VITE_SITE_URL=http://localhost:3000`
-4. Run:
-   `npm run dev`
+Check the preview on a phone and desktop, test the full tracker and widget, confirm /api/health and verify the sitemap and redirects. After review, deploy the same build to Pages with --branch main and merge the reviewed frontend to main. Check both hosts, then submit https://www.paktrack.xyz/sitemap.xml to the verified Search Console property. Track impressions, clicks, CTR and position by page and query over 28-day windows. Review Core Web Vitals when field data is available. Roll back both hosts to their prior deployments on a tracking or routing regression.
 
-## Production settings
+## Editing and checks
 
-- `VITE_SITE_URL=https://www.paktrack.xyz`
-- `VITE_GOOGLE_SITE_VERIFICATION=<google-search-console-token>`
-- `VITE_GA_MEASUREMENT_ID=G-XXXXXXXXXX`
-- `BACKEND_BASE_URL=https://api.paktrack.xyz`
-- `BACKEND_SHARED_SECRET=<strong-random-secret>`
-
-## Notes
-
-- Homepage is courier-selection only.
-- Each courier has its own route such as `/tcs-tracking`, `/leopards-tracking`, and `/postex-tracking`.
-- Single and bulk tracking are both wired to the FastAPI backend through `/api/*` proxy routes.
-
-## Cloudflare Pages
-
-From frontend, run `npm ci`, `node --test worker.test.js` and `npm run build:pages`
-with the public VITE variables above set at build time. Deploy with
-`npx wrangler pages deploy dist --project-name paktrack-xyz --branch main`.
-Direct Upload requires a new deployment after changes.
-Bind TRACKING to the private paktrack-api service in Pages production and preview settings.
-The binding takes priority over the legacy BACKEND_BASE_URL fallback.
-Verify /api/health, /api/couriers and a known shipment before moving DNS.
+Update content and sources before changing dates. The 2026-12-25 sitemap date records this rewrite. Preserve it on unchanged pages. Keep retired URLs in sync across the redirects map and vercel.json. Include only sourced contacts, rates and deadlines. Do not publish personal data in test fixtures. Review provider links and re-test courier responses following changes to official forms.

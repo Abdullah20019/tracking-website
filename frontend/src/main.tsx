@@ -1,15 +1,15 @@
-import {StrictMode} from 'react';
-import {createRoot} from 'react-dom/client';
-import { BrowserRouter } from 'react-router-dom';
-import App from './App.tsx';
-import { Analytics } from './Analytics.tsx';
-import './index.css';
-
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <BrowserRouter>
-      <Analytics />
-      <App />
-    </BrowserRouter>
-  </StrictMode>,
-);
+import React from "react";
+import { createRoot, hydrateRoot } from "react-dom/client";
+import App from "./App";
+import { pages, widget, missing } from "./pages";
+import "./index.css";
+const root = document.getElementById("root")!;
+const page =
+  [...pages, widget].find(
+    (p) =>
+      p.path === location.pathname.replace(/\/$/, "") ||
+      (p.path === "/" && location.pathname === "/"),
+  ) || missing;
+const tree = <App page={page} />;
+if (root.hasChildNodes()) hydrateRoot(root, tree);
+else createRoot(root).render(tree);

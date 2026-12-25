@@ -1,59 +1,54 @@
-import React from 'react';
-import { useLocation } from 'react-router-dom';
-
+import React from "react";
 declare global {
   interface Window {
-    dataLayer?: unknown[];
     gtag?: (...args: unknown[]) => void;
+    dataLayer?: unknown[];
   }
 }
-
-const viteEnv = (import.meta as ImportMeta & { env?: Record<string, string | undefined> }).env;
-const GA_MEASUREMENT_ID = viteEnv?.VITE_GA_MEASUREMENT_ID || process.env.VITE_GA_MEASUREMENT_ID || '';
-
-function ensureAnalyticsScript() {
-  if (!GA_MEASUREMENT_ID || typeof document === 'undefined') {
-    return;
-  }
-
-  if (!document.querySelector(`script[data-ga-src="${GA_MEASUREMENT_ID}"]`)) {
-    const externalScript = document.createElement('script');
-    externalScript.async = true;
-    externalScript.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
-    externalScript.dataset.gaSrc = GA_MEASUREMENT_ID;
-    document.head.appendChild(externalScript);
-  }
-
-  if (!document.querySelector(`script[data-ga-inline="${GA_MEASUREMENT_ID}"]`)) {
-    const inlineScript = document.createElement('script');
-    inlineScript.dataset.gaInline = GA_MEASUREMENT_ID;
-    inlineScript.textContent = `
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      window.gtag = window.gtag || gtag;
-      gtag('js', new Date());
-      gtag('config', '${GA_MEASUREMENT_ID}', { page_path: window.location.pathname });
-    `;
-    document.head.appendChild(inlineScript);
-  }
-}
-
 export function Analytics() {
-  const location = useLocation();
-
+  const [on, set] = React.useState(false);
   React.useEffect(() => {
-    if (!GA_MEASUREMENT_ID) {
+    try {
+      if (localStorage.getItem("pt-stats") !== "yes") return;
+    } catch {
       return;
     }
-
-    ensureAnalyticsScript();
-
-    if (typeof window.gtag === 'function') {
-      window.gtag('config', GA_MEASUREMENT_ID, {
-        page_path: `${location.pathname}${location.search}${location.hash}`,
-      });
-    }
-  }, [location]);
-
-  return null;
+    set(true);
+    const id = import.meta.env.VITE_GA_MEASUREMENT_ID;
+    if (
+      !id ||
+      location.hostname !== "www.paktrack.xyz" ||
+      location.search ||
+      location.hash
+    )
+      return;
+    window.dataLayer = [];
+    window.gtag = function () {
+      window.dataLayer.push(arguments);
+    };
+    window.gtag("js", new Date());
+    window.gtag("config", id, {
+      page_location: location.origin + location.pathname,
+      page_referrer: "",
+      allow_google_signals: false,
+    });
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + id;
+    document.head.append(s);
+  }, []);
+  return (
+    <button
+      onClick={() => {
+        try {
+          localStorage.setItem("pt-stats", on ? "no" : "yes");
+          location.reload();
+        } catch {
+          alert("Site storage is unavailable.");
+        }
+      }}
+    >
+      {on ? "Disable analytics" : "Allow analytics"}
+    </button>
+  );
 }
