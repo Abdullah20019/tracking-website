@@ -554,9 +554,7 @@ function shouldRetryTrackingFailure(message?: string | null) {
 }
 
 function finalizeTrackingFailure(courierId: string, message?: string | null) {
-  if (courierId === 'tcs' && shouldRetryTrackingFailure(message)) {
-    return 'Result not found';
-  }
+
   return message || 'Tracking failed.';
 }
 
@@ -577,7 +575,7 @@ function createRetryingResult(courierName: string, trackingNumber: string): Trac
   };
 }
 
-async function trackOneWithRetry(courierId: string, trackingNumber: string, retryCount = 1): Promise<TrackingResult> {
+async function trackOneWithRetry(courierId: string, trackingNumber: string, retryCount = 1, webTrack?: string): Promise<TrackingResult> {
   let lastResult: TrackingResult | null = null;
   let lastError: Error | null = null;
 
@@ -585,6 +583,7 @@ async function trackOneWithRetry(courierId: string, trackingNumber: string, retr
     try {
       const result = await apiRequest<TrackingResult>('/track', {
         courier: courierId,
+        webTrack,
         trackingNumber,
         autoDetect: false,
       });
@@ -1000,6 +999,7 @@ function TrackingResultCard({ result, index }: { result: TrackingResult; index: 
 const TrackingPage = () => {
   const { courierSlug } = useParams<{ courierSlug: string }>();
   const navigate = useNavigate();
+  const [webTrack, setWebTrack] = React.useState('');
   const [trackingIds, setTrackingIds] = React.useState('');
   const [isTracking, setIsTracking] = React.useState(false);
   const [results, setResults] = React.useState<TrackingResult[]>([]);
@@ -1044,6 +1044,7 @@ const TrackingPage = () => {
 
   const clearTracking = () => {
     trackingRunRef.current += 1;
+    setWebTrack('');
     setTrackingIds('');
     setResults([]);
     setError(null);
@@ -1062,6 +1063,10 @@ const TrackingPage = () => {
       setError('Enter at least one tracking number.');
       return;
     }
+    if (courier.id === 'daewoo' && (ids.length !== 1 || !/^\d{1,15}$/.test(webTrack))) {
+      setError('Enter one consignment number and its numeric Web Track ID from the Daewoo receipt.');
+      return;
+    }
     if (ids.length > 20) {
       setError('Maximum 20 tracking IDs allowed at once.');
       return;
@@ -1070,7 +1075,7 @@ const TrackingPage = () => {
       setIsTracking(true);
       try {
         if (ids.length === 1) {
-          const result = await trackOneWithRetry(courier.id, ids[0], 1);
+          const result = await trackOneWithRetry(courier.id, ids[0], 1, courier.id === 'daewoo' ? webTrack : undefined);
           if (trackingRunRef.current === activeRunId) {
             setResults([result]);
           }
@@ -1181,8 +1186,14 @@ const TrackingPage = () => {
 
         <form onSubmit={handleTrack} className="space-y-8 relative z-10">
           <div className="relative group">
+            {courier.id === 'daewoo' && (
+              <label className="block mb-4 font-bold">Web Track ID from your Daewoo receipt
+                <input className="block w-full rounded-xl border p-4 mt-2" inputMode="numeric" maxLength={15}
+                  value={webTrack} onChange={e => setWebTrack(e.target.value.trim())} required />
+              </label>
+            )}
             <textarea 
-                placeholder="Enter Tracking IDs (separated by line, comma, or space, max 20)&#10;Example:&#10;123456789&#10;987654321"
+                placeholder={courier.id === 'daewoo' ? 'Enter one consignment number' : 'Enter tracking IDs separated by line, comma, or space (max 20)'}
               value={trackingIds}
               onChange={(e) => setTrackingIds(e.target.value)}
               rows={6}
