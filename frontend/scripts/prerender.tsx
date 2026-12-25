@@ -45,14 +45,20 @@ for (const page of [...pages, missing, widget]) {
       author: { "@type": "Organization", name: "PakTrack", url: site },
       datePublished: "2026-12-25",
     });
+  const plain = (text: string) =>
+    text
+      .replaceAll("<!-- -->", "")
+      .replaceAll("&#x27;", "'")
+      .replaceAll("&quot;", '"')
+      .replaceAll("&amp;", "&");
   const questions = [
     ...html.matchAll(
       /<details><summary>(.*?)<\/summary><p>(.*?)<\/p><\/details>/g,
     ),
   ].map(([, q, a]) => ({
     "@type": "Question",
-    name: q.replaceAll("&amp;", "&"),
-    acceptedAnswer: { "@type": "Answer", text: a.replaceAll("&amp;", "&") },
+    name: plain(q),
+    acceptedAnswer: { "@type": "Answer", text: plain(a) },
   }));
   if (questions.length)
     data.push({ "@type": "FAQPage", mainEntity: questions });
@@ -73,7 +79,7 @@ for (const page of [...pages, missing, widget]) {
       description: summary,
       url,
       image: site + "/social.png",
-      type: "website",
+      type: guides.some((g) => g.path === path) ? "article" : "website",
     })
       .map(
         ([k, v]) => '<meta property="og:' + k + '" content="' + esc(v) + '"/>',

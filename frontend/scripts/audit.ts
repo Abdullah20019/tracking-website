@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { pages } from "../src/pages";
-import { site, redirects } from "../src/data";
+import { carriers, site, redirects } from "../src/data";
 const map = fs.readFileSync("dist/sitemap.xml", "utf8");
 const paths = new Set(pages.map((x) => x.path));
 assert.equal(paths.size, pages.length);
@@ -19,7 +19,17 @@ for (const { path } of pages) {
   assert(html.includes('<meta name="description" content="'));
   assert(!html.includes("paktrack.pk"));
   assert(map.includes("<loc>" + site + path + "</loc>"));
-  JSON.parse(html.match(/application\/ld\+json">(.+?)<\/script>/)![1]);
+  const data = JSON.parse(
+    html.match(/application\/ld\+json">(.+?)<\/script>/)![1],
+  );
+  if (carriers.some((c) => c.path === path)) {
+    const faq = data["@graph"].find(
+      (x: Record<string, string>) => x["@type"] === "FAQPage",
+    );
+    assert.equal(faq.mainEntity.length, html.match(/<details>/g)?.length, path);
+    for (const [, fragment] of html.matchAll(/href="#([^"]+)"/g))
+      assert(html.includes('id="' + fragment + '"'), path + "#" + fragment);
+  }
   for (const [, link] of html.matchAll(/(?:href|src)="(\/[^"#]*)/g)) {
     assert(
       paths.has(link) || fs.existsSync("dist" + link),

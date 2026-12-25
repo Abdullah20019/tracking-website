@@ -1,3 +1,4 @@
+import { answers } from "./answers";
 import { carriers } from "./data";
 import { guides } from "./guides";
 import { info } from "./static";
@@ -20,13 +21,17 @@ export const pages: Page[] = [
     title:
       (
         {
+          tcs: "TCS Tracking Pakistan – Track by CN Number",
+          leopards: "Leopards Tracking – Check Courier Status",
+          mp: "M&P Tracking – Track a Courier by Waybill",
+          trax: "Trax Tracking – SLG Trax & Sonic Parcel Status",
           postex: "PostEx Tracking – Call Courier and COD Orders",
           daewoo: "Daewoo Tracking – FastEx Cargo and Courier",
           pakpost: "Pakistan Post Tracking – UMS, GPO and EMTTS",
           blueex: "Blue Ex Tracking – Check a BlueEx Shipment",
         } as Record<string, string>
       )[c.id] || c.name + " Tracking – Check Your Parcel in Pakistan",
-    summary: c.intro,
+    summary: answers[c.id].description,
   })),
   ...info,
   ...guides,

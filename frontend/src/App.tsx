@@ -1,3 +1,4 @@
+import { answers, scenarios } from "./answers";
 import React from "react";
 import {
   ArrowUpRight,
@@ -121,6 +122,17 @@ function Guides({ id = "", all = false }) {
     </section>
   );
 }
+function Sources({ c }: { c: Carrier }) {
+  return (
+    <div className="actions">
+      {answers[c.id].links.map(([label, url]) => (
+        <a key={url} href={url}>
+          {label} <ArrowUpRight />
+        </a>
+      ))}
+    </div>
+  );
+}
 function Support({ c }: { c: Carrier }) {
   return (
     <aside>
@@ -144,19 +156,25 @@ function Support({ c }: { c: Carrier }) {
 }
 function FAQ({ c }: { c?: Carrier }) {
   const q = [
-    [
-      "Where is my " + (c ? c.name + " " : "") + "tracking number?",
-      c?.intro ||
-        "Check your dispatch message or the barcode on your receipt. If the store sent only an order ID, request the courier name and consignment number.",
-    ],
+    ...(c
+      ? answers[c.id].faq
+      : [
+          [
+            "Where is my tracking number?",
+            "Check the dispatch message or barcode on the booking receipt. Ask the seller for the courier name and consignment number if all you have is a shop order ID.",
+          ],
+          [
+            "Which parcel tracking service should I select?",
+            "Use the name on the shipping label. Pakistan Post and some BlueEx numbers have recognizable prefixes, but many couriers issue similar numeric IDs. Select the carrier manually whenever several services could match.",
+          ],
+          [
+            "Why is there no update?",
+            "Check when the courier collected the parcel. A label can exist before the first physical scan. If the promised date has passed, ask the seller to request a trace.",
+          ],
+        ]),
     [
       "Can I track with my phone number or CNIC?",
       "No. PakTrack needs a shipment reference. Never post your CNIC, address or banking codes in a tracking request.",
-    ],
-    [
-      "Why is there no update?",
-      c?.tip ||
-        "Check the courier and number first. A newly booked parcel may be awaiting its first physical scan. If the promised date has passed, ask the sender to open a trace.",
     ],
     [
       "Can I check multiple parcels?",
@@ -227,6 +245,30 @@ function Home() {
             confirm the carrier before searching.
           </p>
           <Compare />
+          <h2>How to track a parcel in Pakistan</h2>
+          <p>
+            Start with the shipping message from your store or the receipt from
+            the counter. Enter the shipment reference above, check the suggested
+            courier and choose Track parcel. Open the latest event to see the
+            last recorded location and time.
+          </p>
+          <p>
+            For postal deliveries, use your complete article ID for{" "}
+            <a href="/ums-tracking">UMS tracking</a> or{" "}
+            <a href="/emtts-tracking">EMTTS tracking</a>. For{" "}
+            <a href="/daewoo-tracking">Daewoo cargo</a>, have both the CN and
+            Web Track ID ready. For{" "}
+            <a href="/postex-tracking">Call Courier orders</a>, check whether
+            the seller booked through PostEx.
+          </p>
+          <h2>Checking multiple shipments for a store</h2>
+          <p>
+            Group numbers by courier before switching to bulk tracking. Paste up
+            to 20 references, one per line. Compare each result with the order
+            you dispatched. A missing record on one parcel does not affect the
+            other searches. You can also{" "}
+            <a href="/tracking-widget">add our tracking form to your shop</a>.
+          </p>
           <Safety />
           <FAQ />
         </div>
@@ -235,6 +277,7 @@ function Home() {
   );
 }
 function Courier({ c }: { c: Carrier }) {
+  const detail = answers[c.id];
   return (
     <>
       <div className="intro">
@@ -252,39 +295,32 @@ function Courier({ c }: { c: Carrier }) {
         <a href={c.url}>Check directly with {c.name}</a>
       </small>
       <div className="reading">
-        <h2>Find your {c.name} number</h2>
+        <nav className="actions" aria-label="Tracking help">
+          <a href="#how">How to track</a>
+          <a href="#scans">Read the scans</a>
+          <a href="#rates">Delivery & rates</a>
+          <a href="#faq">FAQs</a>
+        </nav>
+        <h2 id="how">{detail.heading}</h2>
+        <p>{detail.body}</p>
+        <h3>{c.name} tracking number format</h3>
         <p>
           Accepted format on PakTrack: {c.format}. Masked example{" "}
           <code>{c.example}</code>.
         </p>
         <p lang="ur-Latn">{c.urdu}</p>
+        <h2 id="scans">Reading a {c.name} tracking result</h2>
+        <p>{detail.example}</p>
         <Support c={c} />
         <Status />
-        <h2>Delivery times and charges</h2>
+        <h2 id="rates">{c.name} delivery time and charges</h2>
+        <p>{detail.rates}</p>
+        <Sources c={c} />
         <p>
-          Confirm the quoted service on the receipt. Measure transit time from
-          acceptance and ask <a href={official(c)}>{c.name}</a> for the current
-          route price using packed weight and destination.
+          If the promised delivery date has passed,{" "}
+          <a href="/delayed-parcel">request a shipment trace</a>. Keep the
+          receipt and the last dated scan for your enquiry.
         </p>
-        <table>
-          <tbody>
-            <tr>
-              <th>Before pickup</th>
-              <td>Ask the sender when the parcel will be handed over.</td>
-            </tr>
-            <tr>
-              <th>After acceptance</th>
-              <td>Compare the first scan with the booked delivery window.</td>
-            </tr>
-            <tr>
-              <th>Past the expected date</th>
-              <td>
-                <a href="/delayed-parcel">Request a trace</a> with the last scan
-                and receipt.
-              </td>
-            </tr>
-          </tbody>
-        </table>
         <Guides id={c.id} />
         <Safety />
         <FAQ c={c} />
@@ -347,6 +383,9 @@ function Content({ page }: { page: Page }) {
                 <p>{g.a1}</p>
                 <h2>{g.q2}</h2>
                 <p>{g.a2}</p>
+                <h2>{scenarios[g.path.slice(1)][0]}</h2>
+                <p>{scenarios[g.path.slice(1)][1]}</p>
+                {related && <Sources c={related} />}
                 {related && (
                   <>
                     <Support c={related} />
