@@ -19,7 +19,10 @@ async function mount() {
       query: "?raw",
       import: "default",
     });
-    const id = carriers.find((c) => c.path === page.path)?.id;
+    const id =
+      page.path === "/"
+        ? "home"
+        : carriers.find((c) => c.path === page.path)?.id;
     if (id) guide = await files["../content/" + id + ".txt"]();
   }
   const tree = (

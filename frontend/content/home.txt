@@ -1,0 +1,103 @@
+## Which number should I use for parcel tracking?
+
+A single purchase can leave you with an order ID, a payment reference and a courier tracking number. Each answers a different question. The order ID helps the store find what you bought. The payment reference helps a bank locate a transaction. The tracking number identifies the shipment that carries your purchase.
+
+Imagine ordering a phone and a case together. The store sends one confirmation email and charges you once. The phone ships from a warehouse in Lahore while the case leaves a shop in Karachi. You may receive two tracking numbers and two delivery dates. If one item arrives first, check which package the delivery event belongs to before reporting the other item missing.
+
+### Where to look on a receipt or shipping message
+
+On a courier receipt, look for labels such as CN, consignment number, waybill or tracking ID near the barcode. On a Pakistan Post receipt, look for the article number. If the counter processed several items in one transaction, check the destination beside each entry. The total printed at the bottom applies to the payment and may cover several shipments.
+
+For an online purchase, open the order details and look for a section called shipping, dispatch or package details. Expand each delivery separately. If you received a message with only a link, go back to the store through its usual website or app and compare the order details there. Ask the seller for the reference in plain text if you cannot identify it.
+
+### What if I only have a number and no courier name?
+
+Check who sent the dispatch message. A seller may name the courier in the subject line, the shipping label or a message sent after pickup. A number made entirely of digits can fit several courier formats. The length alone is a poor way to choose between TCS, M&P, PostEx and other carriers.
+
+Ask the sender a precise question. “Which courier collected the parcel, and what number appears on the pickup receipt?” This also helps when a store changed carriers after creating the first label. Keep the earlier message until the new reference shows a journey that matches your order.
+
+## How to read a shipment timeline in Pakistan
+
+Start with the most recent date and time. Read the event and location together, then compare them with the previous entry. A departure scan in Karachi means the parcel was recorded leaving a facility there. A later arrival scan in Lahore gives you a new confirmed location. Between those events, the tracker cannot tell you which road a vehicle is on.
+
+### Example of a parcel travelling from Karachi to Rawalpindi
+
+On Monday evening, the store sends a booking number. On Tuesday morning, the parcel receives its first pickup scan. On Wednesday, a sorting facility records a transfer. On Thursday morning, the history shows arrival in Rawalpindi. If you need to know when to stay home, the next useful event is an assignment for local delivery.
+
+This example illustrates the order of events. Actual transit time depends on the booked service, route and handover time. A shop that prints a label late on Monday might have missed that day’s collection. Ask about the date of physical pickup when measuring how long a parcel has been in transit.
+
+### Why the same city can appear more than once
+
+One facility can receive a shipment, sort it and send it onward. Those steps may all carry the same city name. Look for a change in the action recorded beside each timestamp. A sequence of arrival, processing and dispatch tells you more than a count of the cities on the screen.
+
+If a parcel appears to move away from your address, check the destination printed on the original label. A regional hub can serve several districts. A correct destination and an unexpected intermediate stop call for a different response from a label that lists the wrong city. Ask the sender to address a booking error as soon as you spot it.
+
+## What to do when tracking is unavailable or delayed
+
+The next step depends on what the tracker returned. An empty result, a service error and an old scan describe three different situations. Keep the exact wording of the message when asking for help. It gives the other person a useful starting point.
+
+### No record found
+
+Compare the number with the original receipt, including any letters and leading zeros. If you copied it from a photo, check for spaces in the middle and digits accidentally copied from the line below. Confirm that you selected the carrier on the latest dispatch message.
+
+For a recent order, ask whether the courier has collected it. If the seller has evidence of pickup, ask them to compare the reference on that evidence with the one sent to you. A replacement booking can leave an older tracking link in an automated email.
+
+### Courier service unavailable
+
+Use the official tracking link offered beside the result. You can copy the number and check directly with the carrier. If the official site shows an update, use that information for any immediate decision. If neither service responds and the delivery is urgent, contact the courier using the details on its official website.
+
+### The last scan has not changed
+
+Compare the scan date with the delivery commitment on the receipt. An overnight service between large cities and a delivery to a smaller locality may have different dispatch schedules. A holiday or a closed receiving office can also affect the final handover. Ask the carrier which working day applies to your particular service.
+
+If the promised date has passed, request a trace. Give the last recorded office, the date and the destination. Ask which team will investigate and when you should expect a reply. Keep the complaint reference so another agent can locate the original request.
+
+## Preparing for home delivery or counter collection
+
+Before travelling to an office, confirm how the parcel was booked. A terminal arrival can be part of a home delivery route. For a collection shipment, the named counter might be some distance from the passenger entrance or the nearest booking outlet. Check the location, opening hours and release status before arranging transport.
+
+For delivery to an apartment, give the sender the correct block, entrance and flat number. For an office, check whether the reception desk accepts parcels and whether it can collect items that require payment. A staffed building can still record a missed attempt if the rider cannot reach the person named on the label.
+
+### A delivery attempt appears while you were home
+
+Check missed calls around the time shown and ask anyone at the gate whether a rider visited. Compare the phone number on the order with the one you currently use. If you bought a gift, the store may have put the buyer’s phone number beside the recipient’s address.
+
+Tell the merchant what needs correcting. For example, “The building has two entrances. Please use the gate on the service road and call the recipient at reception.” Ask whether the corrected instructions reached the delivery station and whether another visit has been scheduled.
+
+## Cash on delivery and payment checks
+
+Before paying for a COD parcel, compare the store name, reference and amount with your purchase history. If the merchant ships under a different company name, confirm it through the store’s usual contact channel. A recognizable courier logo alone cannot tell you whether someone in your household placed the order.
+
+Suppose your invoice shows Rs 2,800 for the goods and Rs 200 for delivery. You paid Rs 500 in advance. With no further changes, the balance is Rs 2,500. If the label requests Rs 3,000, ask the merchant to check whether the advance was credited before the shipment was booked.
+
+### If two parcels arrive for one order
+
+Ask the store how payment was divided between the packages. Some orders have the full balance assigned to one shipment. Others have separate amounts due against each reference. Keep proof of the first payment and match it to the number on the bag before accepting a second charge.
+
+When a digital payment remains pending, check your own bank account and save the transaction reference. Contact the bank or seller before trying again. The courier’s delivery status can establish that a package changed hands, but it cannot confirm whether a bank transfer settled.
+
+## Delivered, missing or returning to the seller
+
+If the tracker says delivered and you cannot find the parcel, start with the delivery time. Check with family members, reception or the person authorized to receive items at your workplace. For a shared building, ask whether an incoming parcel register records the handover. Compare the reference on any bag you find with the shipment you were expecting.
+
+If nobody recognizes the delivery, contact the courier and the sender promptly. Ask for the available proof of delivery and the station responsible for the handover. Keep a screenshot of the event and note whom you spoke to. For an online purchase, check the store’s dispute deadline while the courier investigates.
+
+### Following a return or exchange
+
+A return can involve three references. The original shipment shows delivery to the buyer. A pickup reference follows the item back to the merchant. A new consignment number follows the replacement. Keep a short note beside each number so you can tell which journey you are checking.
+
+For a refund, ask the store which event starts its review. The courier may have collected the item while the warehouse is still waiting to inspect it. If the return has already reached the seller, quote that receiving date when asking for a payment update.
+
+## A quick tracking routine for online sellers
+
+At the end of each pickup, compare the list of printed labels with the parcels actually handed over. Mark cancelled bookings and replacement numbers before running a bulk search. Keep each store order linked to its active shipment references so that a staff member can answer a customer without searching through unrelated orders.
+
+For example, a shop sends sixteen packages. Twelve show movement, two show only a booking, one has an address issue and one has no result. Check the missing reference against the receipt first. Ask dispatch whether both booked parcels went with the rider. Give the address issue to the person who can contact the buyer before another attempt.
+
+### What to share with a buyer
+
+A useful update includes the courier, the last confirmed event and what happens next. “Your parcel reached the Faisalabad station this morning. We’ve asked whether it is on today’s delivery route and will update you when the station replies.” That gives the buyer a clear expectation without promising an arrival time the carrier has yet to confirm.
+
+If the customer prefers Roman Urdu, a short enquiry can help them ask for the same information. “Mera parcel kis office tak pohancha hai? Kya rider ko delivery ke liye mil gaya hai ya abhi office mein hai? Agar pata theek karwana ho to seller se rabta karoon ya courier se?”
+
+Share shipment details in a private conversation. When sending a screenshot, crop out other customers’ references, addresses and phone numbers. Keep the original receipt available until the buyer confirms delivery or the return is resolved.

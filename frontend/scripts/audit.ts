@@ -22,7 +22,7 @@ for (const { path } of pages) {
   const data = JSON.parse(
     html.match(/application\/ld\+json">(.+?)<\/script>/)![1],
   );
-  if (carriers.some((c) => c.path === path)) {
+  if (path === "/" || carriers.some((c) => c.path === path)) {
     const article = html
       .split("<main>")[1]
       .split("</main>")[0]

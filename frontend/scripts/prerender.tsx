@@ -19,8 +19,9 @@ for (const page of [...pages, missing, widget]) {
   const url = site + path;
   const title = page.title + " | PakTrack";
   const courier = carriers.find((c) => c.path === path);
-  const guide = courier
-    ? fs.readFileSync("content/" + courier.id + ".txt", "utf8")
+  const guideId = path === "/" ? "home" : courier?.id;
+  const guide = guideId
+    ? fs.readFileSync("content/" + guideId + ".txt", "utf8")
     : "";
   const html = renderToString(
     <GuideText.Provider value={guide}>

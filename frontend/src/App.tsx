@@ -238,19 +238,19 @@ function Home() {
       <div className="wrap">
         <Directory />
         <div className="reading">
-          <Guides />
           <h2>Which courier is handling my order?</h2>
           <p>
             Look for a courier name on the dispatch message. We suggest a
             service for recognizable prefixes. Numeric codes often overlap, so
-            confirm the carrier before searching.
+            confirm the carrier before searching. For help reading a scan, see
+            the <a href="/tracking-status">English and Urdu status guide</a>.
           </p>
           <Compare />
           <h2>How to track a parcel in Pakistan</h2>
           <p>
             Start with the shipping message from your store or the receipt from
             the counter. Enter the shipment reference above, check the suggested
-            courier and choose Track parcel. Open the latest event to see the
+            courier and choose Track parcel. Read the latest event to see the
             last recorded location and time.
           </p>
           <p>
@@ -270,6 +270,8 @@ function Home() {
             other searches. You can also{" "}
             <a href="/tracking-widget">add our tracking form to your shop</a>.
           </p>
+          <FieldGuide name="parcel" />
+          <Guides />
           <Safety />
           <FAQ />
         </div>
