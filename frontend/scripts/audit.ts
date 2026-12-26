@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import { pages } from "../src/pages";
 import { carriers, site, redirects } from "../src/data";
+import { guides } from "../src/guides";
 const map = fs.readFileSync("dist/sitemap.xml", "utf8");
 const paths = new Set(pages.map((x) => x.path));
 assert.equal(paths.size, pages.length);
@@ -22,7 +23,11 @@ for (const { path } of pages) {
   const data = JSON.parse(
     html.match(/application\/ld\+json">(.+?)<\/script>/)![1],
   );
-  if (path === "/" || carriers.some((c) => c.path === path)) {
+  if (
+    path === "/" ||
+    carriers.some((c) => c.path === path) ||
+    guides.some((g) => g.path === path)
+  ) {
     const article = html
       .split("<main>")[1]
       .split("</main>")[0]
@@ -32,16 +37,23 @@ for (const { path } of pages) {
     const count =
       article.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
     console.log(path, count, "words");
+    const isGuide = guides.some((g) => g.path === path);
     assert(
-      count >= 2000 && count <= 2500,
+      count >= 2000 && count <= (isGuide ? 2900 : 2500),
       path + " outside editorial word range",
     );
     assert(html.includes('id="field-guide"'));
     assert(html.includes("/paktrack.webp"));
-    const faq = data["@graph"].find(
-      (x: Record<string, string>) => x["@type"] === "FAQPage",
-    );
-    assert.equal(faq.mainEntity.length, html.match(/<details>/g)?.length, path);
+    if (!isGuide) {
+      const faq = data["@graph"].find(
+        (x: Record<string, string>) => x["@type"] === "FAQPage",
+      );
+      assert.equal(
+        faq.mainEntity.length,
+        html.match(/<details>/g)?.length,
+        path,
+      );
+    }
     for (const [, fragment] of html.matchAll(/href="#([^"]+)"/g))
       assert(html.includes('id="' + fragment + '"'), path + "#" + fragment);
   }

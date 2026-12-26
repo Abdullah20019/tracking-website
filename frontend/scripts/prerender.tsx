@@ -19,7 +19,9 @@ for (const page of [...pages, missing, widget]) {
   const url = site + path;
   const title = page.title + " | PakTrack";
   const courier = carriers.find((c) => c.path === path);
-  const guideId = path === "/" ? "home" : courier?.id;
+  const guidePage = guides.find((g) => g.path === path);
+  const guideId =
+    path === "/" ? "home" : courier?.id || guidePage?.path.slice(1);
   const guide = guideId
     ? fs.readFileSync("content/" + guideId + ".txt", "utf8")
     : "";
@@ -54,6 +56,7 @@ for (const page of [...pages, missing, widget]) {
       mainEntityOfPage: url,
       author: { "@type": "Organization", name: "PakTrack", url: site },
       datePublished: "2026-12-25",
+      dateModified: "2026-12-26",
     });
   const plain = (text: string) =>
     text
@@ -120,7 +123,7 @@ fs.writeFileSync(
           "<url><loc>" +
           site +
           p.path +
-          "</loc><lastmod>2026-12-25</lastmod></url>",
+          "</loc><lastmod>2026-12-26</lastmod></url>",
       )
       .join("") +
     "</urlset>",

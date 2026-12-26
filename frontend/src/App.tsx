@@ -375,13 +375,18 @@ function Content({ page }: { page: Page }) {
             {g && (
               <>
                 <small>
-                  PakTrack · 25 December 2026 ·{" "}
+                  PakTrack · Updated 26 December 2026 ·{" "}
                   <a href="/editorial-policy">Editorial policy</a>
                 </small>
-                {related && (
+                {related ? (
                   <>
                     <h2>Check a {related.name} shipment</h2>
                     <Tracker carrier={related} />
+                  </>
+                ) : (
+                  <>
+                    <h2>Check a parcel</h2>
+                    <Tracker />
                   </>
                 )}
                 <h2>{g.q1}</h2>
@@ -390,6 +395,7 @@ function Content({ page }: { page: Page }) {
                 <p>{g.a2}</p>
                 <h2>{scenarios[g.path.slice(1)][0]}</h2>
                 <p>{scenarios[g.path.slice(1)][1]}</p>
+                <FieldGuide name={related?.name || "parcel"} />
                 {related && <Sources c={related} />}
                 {related && (
                   <>
