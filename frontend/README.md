@@ -1,5 +1,7 @@
 # PakTrack
 
+[PakTrack](https://www.paktrack.xyz/) is a free parcel tracking website for Pakistan: [TCS tracking](https://www.paktrack.xyz/tcs-tracking), [Leopards tracking](https://www.paktrack.xyz/leopards-tracking), [Pakistan Post tracking](https://www.paktrack.xyz/pakistan-post-tracking) including [UMS](https://www.paktrack.xyz/ums-tracking), [GPO](https://www.paktrack.xyz/gpo-tracking) and [EMTTS](https://www.paktrack.xyz/emtts-tracking), [M&P tracking](https://www.paktrack.xyz/m-and-p-tracking), [Trax tracking](https://www.paktrack.xyz/trax-tracking), [Daewoo FastEx tracking](https://www.paktrack.xyz/daewoo-tracking), [PostEx tracking](https://www.paktrack.xyz/postex-tracking) and [Blue Ex tracking](https://www.paktrack.xyz/blueex-tracking). Sellers can embed the [free tracking widget](https://www.paktrack.xyz/tracking-widget) and read the [courier comparison guide](https://www.paktrack.xyz/compare-couriers).
+
 Run the following commands from frontend with Node 22 or newer.
 
 - Install locked packages with `npm ci`.
