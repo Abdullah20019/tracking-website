@@ -1,5 +1,5 @@
 import { GuideText, readGuide } from "./FieldGuide";
-import { carriers } from "./data";
+import { guideFile } from "./updates";
 import React from "react";
 import { createRoot, hydrateRoot } from "react-dom/client";
 import App from "./App";
@@ -19,10 +19,7 @@ async function mount() {
       query: "?raw",
       import: "default",
     });
-    const id =
-      page.path === "/"
-        ? "home"
-        : carriers.find((c) => c.path === page.path)?.id;
+    const id = guideFile(page.path);
     if (id) guide = await files["../content/" + id + ".txt"]();
   }
   const tree = (

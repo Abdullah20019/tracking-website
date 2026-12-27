@@ -42,3 +42,15 @@ test("preview respects 404 and cannot be indexed", async () => {
   assert.equal(r.status, 404);
   assert.equal(r.headers.get("X-Robots-Tag"), "noindex");
 });
+test('status rejects unknown hosts before any external check',async t=>{
+const f=t.mock.method(globalThis,'fetch',async()=>Response.json({}))
+const r=await worker.fetch(new Request('https://test.pages.dev/api/status?carrier=https://example.com'),{})
+assert.equal(r.status,400)
+assert.equal(f.mock.calls.length,0)
+})
+test('status checks only the public page with no user input',async t=>{
+const f=t.mock.method(globalThis,'fetch',async()=>new Response('OK'))
+const r=await worker.fetch(new Request('https://test.pages.dev/api/status?carrier=tcs&private=test'),{})
+assert.equal(f.mock.calls[0].arguments[0],'https://www.tcsexpress.com/')
+assert.equal((await r.json()).reachable,true)
+})

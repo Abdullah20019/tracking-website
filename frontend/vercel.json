@@ -13,11 +13,6 @@
       "permanent": true
     },
     {
-      "source": "/call-courier-tracking",
-      "destination": "/postex-tracking",
-      "permanent": true
-    },
-    {
       "source": "/blog/tcs-tracking-guide-pakistan",
       "destination": "/tcs-tracking",
       "permanent": true

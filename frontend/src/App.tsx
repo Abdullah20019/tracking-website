@@ -1,3 +1,13 @@
+import {
+  Availability,
+  ReferenceTable,
+  Facts,
+  LocalHelp,
+  Topics,
+  Questions,
+  variants,
+} from "./Resources";
+import { newPage, modified } from "./updates";
 import { FieldGuide } from "./FieldGuide";
 import { answers, scenarios } from "./answers";
 import React from "react";
@@ -188,7 +198,7 @@ function FAQ({ c }: { c?: Carrier }) {
     <section id="faq">
       <h2>Frequently asked questions</h2>
       {q.map(([a, b]) => (
-        <details key={a}>
+        <details data-faq="true" key={a}>
           <summary>{a}</summary>
           <p>{b}</p>
         </details>
@@ -223,11 +233,11 @@ function Home() {
                 <i /> PARCEL TRACKING PAKISTAN
               </div>
               <h1>
-                Track your parcel<span>.</span>
+                Parcel Tracking Pakistan<span>.</span>
               </h1>
               <p>
-                One place to check deliveries across Pakistan’s
-                <br className="desktop" /> leading courier services.
+                Enter your tracking number to check
+                <br className="desktop" /> eight courier services in Pakistan.
               </p>
             </div>
             <img src="/journey.svg" width="600" height="410" alt="" />
@@ -246,6 +256,7 @@ function Home() {
             the <a href="/tracking-status">English and Urdu status guide</a>.
           </p>
           <Compare />
+          <Availability />
           <h2>How to track a parcel in Pakistan</h2>
           <p>
             Start with the shipping message from your store or the receipt from
@@ -291,7 +302,7 @@ function Courier({ c }: { c: Carrier }) {
             : c.name + " Tracking"}
         </h1>
       </div>
-      <p>{c.intro}</p>
+      <p className="quick">{c.intro}</p>
       <Tracker carrier={c} />
       <small>
         Independent service · <a href="/privacy-policy">Tracking privacy</a> ·{" "}
@@ -313,7 +324,11 @@ function Courier({ c }: { c: Carrier }) {
           <code>{c.example}</code>.
         </p>
         <p lang="ur-Latn">{c.urdu}</p>
-        <h2 id="scans">Reading a {c.name} tracking result</h2>
+        <Facts c={c} />
+        <LocalHelp c={c} />
+        <h2 id="scans">
+          {variants[c.id] || "Reading a " + c.name + " tracking result"}
+        </h2>
         <p>{detail.example}</p>
         <Support c={c} />
         <Status />
@@ -339,6 +354,7 @@ function Content({ page }: { page: Page }) {
   const c = carriers.find((x) => x.path === path);
   const g = guides.find((x) => x.path === path);
   const related = carriers.find((x) => x.id === g?.id);
+  const extra = newPage(path);
   const detail = info.find((x) => x.path === path)?.detail;
   return (
     <div className="wrap content">
@@ -356,17 +372,85 @@ function Content({ page }: { page: Page }) {
       ) : (
         <>
           <div className="reading">
-            <h1>{page.title}</h1>
-            <p>{page.summary}</p>
+            <h1 id="guide-start">{page.title}</h1>
+            <p className={g ? "quick" : undefined}>{page.summary}</p>
+            {extra && (
+              <p>
+                <a href={extra.url} rel="noreferrer" target="_blank">
+                  {extra.label} ↗
+                </a>
+              </p>
+            )}
+            {path === "/about-us" && (
+              <>
+                <h2>What we can check</h2>
+                <p>
+                  We display public tracking events for eight carriers. For a
+                  marketplace order, we explain where to find the active
+                  delivery reference. A public tracking event cannot establish
+                  when a bank credited a payment or who opened a package.
+                </p>
+                <p>
+                  See our <a href="/editorial-policy">source policy</a> and{" "}
+                  <a href="/privacy-policy">tracking privacy notice</a>.
+                </p>
+              </>
+            )}
+            {path === "/editorial-policy" && (
+              <>
+                <h2>Sources and corrections</h2>
+                <p>
+                  We give priority to the carrier’s own booking, support and
+                  pricing pages. A listed phone number is a published contact,
+                  not evidence of a completed call. We use illustrative examples
+                  for rates and route decisions. For current terms follow the
+                  provider links.
+                </p>
+                <p>
+                  PakTrack is the publisher. A content update date records an
+                  edit. It does not certify that an individual reviewer or
+                  courier endorsed the article.
+                </p>
+              </>
+            )}
+            {path === "/contact-us" && (
+              <>
+                <h2>Who can resolve your issue?</h2>
+                <p>
+                  Ask the merchant about an uncollected order, a duplicate
+                  charge or a refund. Ask the carrier to check a specific scan,
+                  attempt or holding office. PakTrack cannot accept complaints
+                  on a courier’s behalf.
+                </p>
+                <h2>Official courier contact directory</h2>
+              </>
+            )}
             {detail && <p>{detail}</p>}
             {path === "/404" && <a href="/">Open parcel tracker →</a>}
             {path === "/tracking-widget" && (
               <>
+                <h2>Install on a shop help page</h2>
+                <p>
+                  Paste this snippet into a custom HTML section of your store.
+                  Check that your publishing platform permits external frames
+                  and that the form is usable on a narrow phone. The full
+                  tracker also works as a <a href="/">direct link</a> if your
+                  store filters embeds.
+                </p>
                 <pre>
                   {'<iframe src="' +
                     site +
                     '/widget" title="Track a parcel" width="100%" height="560" loading="lazy"></iframe>'}
                 </pre>
+                <h2>Test the embedded form</h2>
+                <p>
+                  Use one authorized shipment and check that the timeline
+                  scrolls inside the frame. On mobile, verify that the carrier
+                  selector, official fallback and clear button are reachable.
+                  Increase the frame height if the store theme crops results.
+                  Leave the parcel number out of the embed code and analytics.
+                </p>
+                <h2>Try the tracker</h2>
                 <Tracker />
               </>
             )}
@@ -375,10 +459,10 @@ function Content({ page }: { page: Page }) {
             {g && (
               <>
                 <small>
-                  PakTrack · 25 December 2026 ·{" "}
+                  PakTrack · Updated {modified(path)} ·{" "}
                   <a href="/editorial-policy">Editorial policy</a>
                 </small>
-                {related && (
+                {related && (!extra || path === "/call-courier-tracking") && (
                   <>
                     <h2>Check a {related.name} shipment</h2>
                     <Tracker carrier={related} />
@@ -388,8 +472,23 @@ function Content({ page }: { page: Page }) {
                 <p>{g.a1}</p>
                 <h2>{g.q2}</h2>
                 <p>{g.a2}</p>
-                <h2>{scenarios[g.path.slice(1)][0]}</h2>
-                <p>{scenarios[g.path.slice(1)][1]}</p>
+                <ReferenceTable path={path} />
+                {extra ? (
+                  <FieldGuide
+                    name={extra.title}
+                    backTo={
+                      path === "/call-courier-tracking"
+                        ? "#track"
+                        : "#guide-start"
+                    }
+                  />
+                ) : (
+                  <>
+                    <h2>{scenarios[g.path.slice(1)][0]}</h2>
+                    <p>{scenarios[g.path.slice(1)][1]}</p>
+                  </>
+                )}
+                {related && <Facts c={related} />}
                 {related && <Sources c={related} />}
                 {related && (
                   <>
@@ -399,18 +498,11 @@ function Content({ page }: { page: Page }) {
                     </a>
                   </>
                 )}
-                <div className="links">
-                  {guides
-                    .filter((x) => x.id === g.id && x !== g)
-                    .map((x) => (
-                      <a href={x.path} key={x.path}>
-                        {x.title} →
-                      </a>
-                    ))}
-                </div>
+                <Questions guide={g} />
+                <Topics guide={g} />
               </>
             )}
-            {path === "/blog" && <Guides all />}
+            {path === "/blog" && <Topics />}
             {path === "/contact-us" &&
               carriers.map((x) => (
                 <p key={x.id}>

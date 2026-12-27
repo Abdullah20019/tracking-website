@@ -1,3 +1,4 @@
+import { guides } from "../src/guides";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { pages } from "../src/pages";
@@ -7,6 +8,12 @@ const paths = new Set(pages.map((x) => x.path));
 assert.equal(paths.size, pages.length);
 assert.equal(new Set(pages.map((x) => x.title)).size, pages.length);
 assert.equal(new Set(pages.map((x) => x.summary)).size, pages.length);
+const keywords: { keyword: string; url: string }[] = JSON.parse(
+  fs.readFileSync("scripts/keywords.json", "utf8"),
+);
+assert.equal(new Set(keywords.map((k) => k.keyword)).size, 73);
+assert.equal(paths.size, 54);
+const inbound = new Map<string, Set<string>>();
 const dests = new Set<string>();
 for (const { path } of pages) {
   const html = fs.readFileSync(
@@ -38,10 +45,24 @@ for (const { path } of pages) {
     );
     assert(html.includes('id="field-guide"'));
     assert(html.includes("/paktrack.webp"));
+  }
+  assert(
+    html.match(/<meta name="description" content="([^"]*)"/)![1].length >= 120,
+    path,
+  );
+  if (
+    path === "/" ||
+    carriers.some((c) => c.path === path) ||
+    guides.some((g) => g.path === path)
+  ) {
     const faq = data["@graph"].find(
       (x: Record<string, string>) => x["@type"] === "FAQPage",
     );
-    assert.equal(faq.mainEntity.length, html.match(/<details>/g)?.length, path);
+    assert.equal(
+      faq.mainEntity.length,
+      html.match(/<details data-faq="true">/g)?.length,
+      path,
+    );
     for (const [, fragment] of html.matchAll(/href="#([^"]+)"/g))
       assert(html.includes('id="' + fragment + '"'), path + "#" + fragment);
   }
@@ -51,8 +72,15 @@ for (const { path } of pages) {
       path + " -> " + link,
     );
     dests.add(link);
+    if (path !== link) {
+      if (!inbound.has(link)) inbound.set(link, new Set());
+      inbound.get(link)!.add(path);
+    }
   }
 }
+for (const g of guides) assert((inbound.get(g.path)?.size || 0) >= 10, g.path);
+for (const k of keywords) assert(paths.has(k.url.split("#")[0]), k.keyword);
+console.log("73 mapped keywords and 36 guide link checks passed");
 for (const path of paths) assert(dests.has(path), "Orphan: " + path);
 for (const [from, to] of Object.entries(redirects)) {
   assert(!paths.has(from) && paths.has(to));

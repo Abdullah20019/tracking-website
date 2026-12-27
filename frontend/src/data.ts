@@ -47,7 +47,7 @@ export const carriers = [
     "021-111-202-202",
     "10–18 digits",
     "1234 •••• 5678",
-    "For M and P tracking, use the consignment number from the Müller & Phipps waybill or dispatch message. Preserve any leading zero.",
+    "For M&P parcel tracking, use the consignment number from the Müller & Phipps waybill or dispatch message. Preserve any leading zero.",
     "If the shipment is at a destination hub, compare the booking service with the promised date. An arrival scan alone does not mean the rider has it.",
     "Waybill and service level",
     "Waybill ka number likhein, order ID nahin.",
@@ -60,7 +60,7 @@ export const carriers = [
     "021-111-118-729",
     "6–24 digits",
     "123 ••••• 789",
-    "Look for the Trax tracking number on the shipping label. Sellers may call their booking dashboard Sonic. Recipients can use the public tracking page without signing into the seller account.",
+    "For Trax parcel tracking, look for the shipment number on the shipping label. Sellers may call their booking dashboard Sonic. Recipients can use the public tracking page without signing into the seller account.",
     "When a shipment is on hold, ask the seller to check the latest remarks in Sonic. Only the merchant may be able to correct the booking.",
     "SLG Trax and Sonic",
     "Seller se Trax ka tracking number lein.",
@@ -73,7 +73,7 @@ export const carriers = [
     "042-111-007-009",
     "8–12 digits plus Web Track ID",
     "1234 •••• 90",
-    "Find the consignment number and separate Web Track ID on the FastEx receipt. Enter one pair at a time. Do not enter a CNIC in either field.",
+    "For Daewoo parcel tracking, find the consignment number and separate Web Track ID on the FastEx receipt. Enter one pair at a time. Do not enter a CNIC in either field.",
     "For terminal collection, confirm the receiving terminal, opening hours and identification requirements before travelling. For doorstep delivery wait for a rider update.",
     "Terminal pickup or doorstep",
     "Receipt se CN aur Web Track ID dono darj karein.",
@@ -99,7 +99,7 @@ export const carriers = [
     "021-111-258339",
     "10 digits or CP and 12 digits",
     "CP 1234 •••• 5678",
-    "For Blue Ex tracking, use the reference next to the parcel barcode. Keep CP when it appears on the label. Ask the merchant for the courier reference if you only have an invoice.",
+    "For BlueEx parcel tracking, use the reference next to the parcel barcode. Keep CP when it appears on the label. Ask the merchant for the courier reference if you only have an invoice.",
     "If the official tracker offers a follow-up action, check its instructions before requesting another delivery. A request is not a delivery confirmation.",
     "E-commerce shipments",
     "Label par CP ho to usay bhi likhein.",
@@ -174,7 +174,6 @@ export const official = (c: Carrier) =>
 export const redirects: Record<string, string> = {
   "/mp-tracking": "/m-and-p-tracking",
   "/blog/m-and-p-tracking-guide": "/m-and-p-tracking",
-  "/call-courier-tracking": "/postex-tracking",
 };
 for (const c of carriers)
   redirects[

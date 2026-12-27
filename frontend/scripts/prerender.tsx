@@ -1,3 +1,4 @@
+import { guideFile, modified, published } from "../src/updates";
 import { GuideText } from "../src/FieldGuide";
 import React from "react";
 import { renderToString } from "react-dom/server";
@@ -18,8 +19,7 @@ for (const page of [...pages, missing, widget]) {
   const { path, summary } = page;
   const url = site + path;
   const title = page.title + " | PakTrack";
-  const courier = carriers.find((c) => c.path === path);
-  const guideId = path === "/" ? "home" : courier?.id;
+  const guideId = guideFile(path);
   const guide = guideId
     ? fs.readFileSync("content/" + guideId + ".txt", "utf8")
     : "";
@@ -43,7 +43,22 @@ for (const page of [...pages, missing, widget]) {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: site + "/" },
-        { "@type": "ListItem", position: 2, name: page.title, item: url },
+        ...(guides.some((g) => g.path === path)
+          ? [
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: "Guides",
+                item: site + "/blog",
+              },
+            ]
+          : []),
+        {
+          "@type": "ListItem",
+          position: guides.some((g) => g.path === path) ? 3 : 2,
+          name: page.title,
+          item: url,
+        },
       ],
     });
   if (guides.some((g) => g.path === path))
@@ -53,7 +68,9 @@ for (const page of [...pages, missing, widget]) {
       url,
       mainEntityOfPage: url,
       author: { "@type": "Organization", name: "PakTrack", url: site },
-      datePublished: "2026-12-25",
+      datePublished: published(path),
+      dateModified: modified(path),
+      publisher: { "@type": "Organization", name: "PakTrack", url: site },
     });
   const plain = (text: string) =>
     text
@@ -63,7 +80,7 @@ for (const page of [...pages, missing, widget]) {
       .replaceAll("&amp;", "&");
   const questions = [
     ...html.matchAll(
-      /<details><summary>(.*?)<\/summary><p>(.*?)<\/p><\/details>/g,
+      /<details data-faq="true"><summary>(.*?)<\/summary><p>(.*?)<\/p><\/details>/g,
     ),
   ].map(([, q, a]) => ({
     "@type": "Question",
@@ -120,7 +137,9 @@ fs.writeFileSync(
           "<url><loc>" +
           site +
           p.path +
-          "</loc><lastmod>2026-12-25</lastmod></url>",
+          "</loc><lastmod>" +
+          modified(p.path) +
+          "</lastmod></url>",
       )
       .join("") +
     "</urlset>",

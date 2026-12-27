@@ -15,7 +15,7 @@ export const answers: Record<
     description:
       "Track a TCS parcel online by CN number in Pakistan. Read shipment status, check delivery times and find the TCS helpline, WhatsApp and rate calculator.",
     heading: "How to track a TCS parcel by CN number",
-    body: "For TCS courier tracking, select Single parcel and type the digits on your consignment note in one line. If the receipt lists several items, check whether each has its own CN. Use bulk tracking only for distinct numbers. The result shows the latest courier update followed by the scan history.",
+    body: "For TCS parcel tracking, select Single parcel and type the digits on your consignment note in one line. If the receipt lists several items, check whether each has its own CN. Use bulk tracking only for distinct numbers. The result shows the latest courier update followed by the scan history.",
     example:
       "Suppose a document booked in Karachi is marked “Arrived at TCS Facility” in Lahore. Check whether Lahore is the delivery city. If it is an intermediate station, look for an onward dispatch. If Lahore is the destination, wait for an out-for-delivery scan before expecting a visit.",
     rates:

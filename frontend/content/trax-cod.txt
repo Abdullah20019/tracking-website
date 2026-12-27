@@ -1,0 +1,35 @@
+## Starting a Trax COD account through Sonic
+
+Use the official Sonic registration route for a new merchant account. An existing seller should check which business account already holds the shipment history before registering again. Ask the account administrator who is responsible for updating sender information and receiving payment notices.
+
+Prepare the locations from which you dispatch, your typical parcel size and the areas you serve. Confirm which services cover those routes and which documents the provider needs. Keep identity and settlement records within the official onboarding process. PakTrack does not receive registration forms or verify merchant accounts.
+
+## Preparing a collection list
+
+Group packed orders by pickup point. Check each label against the intended product, phone number, address and amount due. When several people prepare shipments, have one person compare the final bags with the active booking list. Remove any label replaced during packing.
+
+For example, a store prepares fifteen orders and changes the delivery address on two. If both old labels remain in an export, seventeen rows may appear even though fifteen bags are ready. Match the active references before requesting a trace for a missing pickup.
+
+## When the buyer asks about a hold
+
+Read the latest remark in the merchant record and ask the buyer about the specific issue. A request for a clearer address needs the missing block or entrance. A disputed amount needs the order total, any advance and the balance shown on the label. Asking simply whether the buyer wants the item can leave the original problem unresolved.
+
+Record the correction and when it was sent. Ask whether it reached the delivery team before the next attempt. If a return has already left the station, contact the buyer about the replacement process instead of promising a visit the courier cannot make.
+
+## Tracking exchanges and reverse movement
+
+Keep separate references for the outgoing shipment, the collection of returned goods and the replacement. A delivery event on the first record can remain correct even after the customer has returned the product. Use the pickup receipt to confirm which item entered the return network.
+
+When the warehouse receives the return, compare the contents with the approved exchange. If there is a price difference, agree on the new amount before printing the replacement label. Avoid copying the original full collection value onto a replacement covered by an earlier payment.
+
+## Reading a COD settlement report
+
+Start with the statement period and match the active shipment numbers. Separate delivered orders, disputed handovers and returns. For each completed sale compare the expected collection with the recorded amount and the charges applied under the merchant terms.
+
+If one credit covers several orders, keep the statement reference next to each contributing CN. Ask account support to explain unmatched amounts using that reference and an example shipment. This is usually more useful than sending a long list of every order dispatched that week.
+
+## Measuring delivery outcomes for one pickup day
+
+Suppose twelve shipments leave the shop together. Nine reach buyers, one has a recorded refusal and two remain in transit. Record nine deliveries as complete, one refusal for the returns team and two pending movements. Treat the two pending shipments as open until a newer event resolves them.
+
+Use the same pickup group when comparing outcomes over time. A statement covering several booking days can include credits from earlier sales. Check the active CN on each line before concluding that a payment is missing. Keep the date you last reconciled the group so a second person can continue the work without counting a credit twice.

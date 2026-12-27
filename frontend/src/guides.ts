@@ -1,11 +1,12 @@
+import { labels, focuses, additions } from "./topics";
 // Each entry answers one task. The carrier determines the related tracker and source.
-export const guides = [
+const original = [
   [
     "ums-tracking",
     "UMS tracking for urgent mail",
     "pakpost",
     "UMS is Pakistan Post’s Urgent Mail Service. Use the article reference printed on the counter receipt, including the UMS prefix.",
-    "How to trace urgent mail",
+    "How to check Pak Post UMS tracking online",
     "Start with the booking office and date. The next entry may describe dispatch in a mail bag. Check the office named after “to” to see where that bag is headed.",
     "When an urgent letter is late",
     "For time-sensitive documents, keep a copy of the receipt and ask the booking office for a trace. Record the date of your enquiry and ask how to request proof of delivery.",
@@ -54,7 +55,7 @@ export const guides = [
     "tcs-helpline",
     "TCS helpline and shipment enquiries",
     "tcs",
-    "Use the official TCS contact directory to choose a support channel for the shipment. Avoid numbers posted in public comments.",
+    "Check the TCS helpline number 111-123-456 in the official TCS contact directory to choose a support channel for the shipment. Avoid numbers posted in public comments.",
     "Ask for a station check",
     "Give the CN, last scan, destination city and booking date. Ask whether the parcel is at a hub or already assigned to a courier.",
     "For a disputed delivery",
@@ -252,11 +253,13 @@ export const guides = [
   ],
 ].map(([slug, title, id, summary, q1, a1, q2, a2]) => ({
   path: "/" + slug,
-  title,
+  title: labels[slug] || title,
   id,
-  summary,
+  summary: focuses[slug] || summary,
   q1,
   a1,
   q2,
   a2,
 }));
+
+export const guides = [...original, ...additions];

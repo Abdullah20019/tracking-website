@@ -1,0 +1,35 @@
+## Setting up cash on delivery with TCS
+
+Prepare a short description of your shop before asking for an account. Include the dispatch city, expected number of parcels, typical packed weight and average amount collected. A seller sending a few local orders needs a different quotation from a warehouse shipping several cartons to different cities every day.
+
+Ask an Express Centre or the official customer team which service is available for your order pattern. Confirm the registration requirements, pickup arrangement and settlement method. Request the terms in writing so the person handling payments can check them later. Submit business and banking documents only through the verified onboarding process.
+
+## Booking the first order
+
+Check the buyer’s full delivery address and contact number against the order. Include the correct area, block and receiving hours for an office. Confirm the merchant name that will appear on the package. A buyer who recognizes your shop but sees an unfamiliar account name may refuse an otherwise correct parcel.
+
+Calculate the amount still due. Suppose goods cost Rs 2,400 and shipping is Rs 200. After an acknowledged advance of Rs 600, the remaining collection is Rs 2,000. Check the label before handover and tell the customer what to expect. Keep the receipt for the advance alongside the order record.
+
+## Tracking the pickup and delivery
+
+A printed waybill identifies a booking. Compare the number on the bag with the pickup sheet to establish which packages actually left. Send the active CN to the buyer after handover. If you replaced an earlier label, explain which number to use and mark the previous one as cancelled in your records.
+
+When a buyer reports an unsuccessful attempt, check the latest event and ask which instructions are needed. Confirm whether the parcel is still at the destination station before promising another visit. Record any correction and the time it was submitted.
+
+## Reconciling the amount collected
+
+Use one row per active consignment. Record the order value, advance, expected cash amount, delivery event and any fee shown in your agreement. Compare the resulting amount with the settlement statement for the correct period. A parcel delivered near a cutoff may appear in a different statement from one delivered earlier.
+
+If the amount differs, check whether freight or another agreed adjustment appears separately. Identify the specific CN, expected amount, statement line and difference when contacting account support. Remove unrelated buyer information from evidence sent with the enquiry.
+
+## Handling refusals and returns
+
+A refusal can result from an unexpected collection amount, a duplicate delivery or an order the buyer no longer wants. Ask for the recorded reason before creating another booking. Confirm the buyer still wants the item and agree on any new charge.
+
+When the parcel comes back, count and inspect the contents before restoring inventory. Record the return cost separately from outward freight. This makes it easier to calculate the actual cost of completed sales and compare services for future orders.
+
+## Setting expectations for the person receiving the parcel
+
+Before the first delivery attempt, send a short message naming the store, the amount due and the item being dispatched. If the buyer is sending a gift, ask who is expected to pay. A recipient who believes a gift was prepaid may refuse an unexpected collection.
+
+When two packages are travelling under separate references, state the balance for each bag. Make a note of any amount already received so another staff member can answer a customer without guessing. If a replacement is dispatched later, create a separate entry showing whether the original payment covers it and what additional charge the buyer has approved.

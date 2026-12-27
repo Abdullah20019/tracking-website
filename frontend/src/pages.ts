@@ -6,7 +6,7 @@ export type Page = { path: string; title: string; summary: string };
 export const pages: Page[] = [
   {
     path: "/",
-    title: "Parcel Tracking Pakistan – Track Your Courier Online",
+    title: "Parcel Tracking Pakistan – Track All Major Couriers",
     summary:
       "Track parcels across Pakistan with TCS, Leopards, Pakistan Post, M&P, Trax, Daewoo FastEx, PostEx and BlueEx. Check one delivery or up to 20 at once.",
   },
@@ -14,7 +14,7 @@ export const pages: Page[] = [
     path: "/blog",
     title: "Pakistan courier guides and parcel help",
     summary:
-      "Find a courier helpline, check postage, understand delays and get help with delivery in Pakistan.",
+      "Search Pakistan courier guides by service, delivery issue or shipping cost. Compare COD options, find helplines and check what to do after a missed attempt.",
   },
   ...carriers.map((c) => ({
     path: c.path,
@@ -25,7 +25,7 @@ export const pages: Page[] = [
           leopards: "Leopards Tracking – Check Courier Status",
           mp: "M&P Tracking – Track a Courier by Waybill",
           trax: "Trax Tracking – SLG Trax & Sonic Parcel Status",
-          postex: "PostEx Tracking – Call Courier and COD Orders",
+          postex: "PostEx Tracking – Check Your COD Order",
           daewoo: "Daewoo Tracking – FastEx Cargo and Courier",
           pakpost: "Pakistan Post Tracking – UMS, GPO and EMTTS",
           blueex: "Blue Ex Tracking – Check a BlueEx Shipment",

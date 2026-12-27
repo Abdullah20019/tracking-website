@@ -1,0 +1,101 @@
+## Find the package inside your Daraz order
+
+Start in the Daraz account used at checkout. Open your orders and select the purchase by date, product and amount. Look for the package or delivery details attached to the item. The labels in the app and website can change, so use the item name and delivery estimate to make sure you have the right shipment.
+
+If you purchased several products together, expand the individual packages. A single payment can cover items sold by different merchants or sent from different warehouses. A delivered badge on one package may sit beside another package that is still being prepared. Check which product belongs to each shipment before contacting support.
+
+### If the order does not appear
+
+Check the account in which the purchase was placed. Someone may have used a family member’s account to order a gift or another phone number for a previous purchase. Search your own messages for the confirmation date and compare the order reference with the one displayed in Daraz. Keep login details and verification codes private.
+
+If you can find a bank debit but no order confirmation, contact Daraz through its official help center. Keep the transaction date, amount and payment reference ready. The courier cannot determine whether checkout completed from a bank reference alone. Ask your bank to confirm the transaction status if the payment remains unresolved.
+
+## Which Daraz tracking number can I use outside the app?
+
+The Daraz order ID identifies the purchase within the marketplace. A courier consignment number identifies the package that travels through a delivery network. Sometimes the delivery details show a carrier and an external shipment number. In that case, compare the carrier name with the directory below and use the matching tracker.
+
+If the package shows only Daraz logistics information, follow it inside Daraz. PakTrack cannot sign into your account or retrieve private order details. A long numeric order ID can resemble a courier number. Trying that value with several unrelated carriers can return a misleading result.
+
+### A checkout with three products
+
+Imagine buying headphones, a charging cable and a notebook. The headphones and cable are packed together by one seller. A second merchant sends the notebook separately. Write down which items appear under each package. If the notebook arrives first, mark that package complete and continue following the electronics shipment.
+
+If the electronics package arrives with only the cable, check the packing information before opening a claim. The headphones might have received a separate reference after packing. If they are listed in the same package, retain the wrapper and label. Report the missing product against that order item rather than describing the whole parcel as undelivered.
+
+## Understanding a Daraz delivery estimate
+
+An estimate can include time for the seller to prepare goods, movement between facilities and the local delivery run. Read the dates shown for the specific package. A promise on a product listing viewed today may apply to another location or a new booking. Use the estimate attached to the purchase you made.
+
+### Processing or ready for pickup
+
+A seller may create shipment information before the goods leave the warehouse. If the history shows only preparation, check whether the expected dispatch date has passed. For an item needed before a particular event, ask support which options remain while the order is still being prepared.
+
+A cancellation request and a completed cancellation can look similar at a glance. Check the order details for the actual outcome before placing a duplicate order. Save the confirmation if support advises reordering. This reduces the chance of receiving two packages with separate payment requests.
+
+### In transit or at a sorting facility
+
+A sorting facility can serve multiple districts. Look at the latest timestamp and the action recorded there. An arrival followed by a departure shows movement through the same location. A repeat of an older entry without a newer time gives you little additional information.
+
+If a destination looks wrong, compare the delivery details saved on the order with the address you currently use. Editing your profile after checkout may not update a package already in transit. Contact official support promptly and ask whether a correction is still possible.
+
+### Out for delivery
+
+Check that the contact number on the order is reachable. If someone else will receive the parcel, tell them which item is expected and whether money is due. For an office, confirm that the front desk accepts personal deliveries. For a gated building, identify the entrance that riders can use.
+
+An out-for-delivery event gives no precise arrival time. If you miss a call, check the app for an attempt remark and available actions. Use the official support channel to confirm whether another visit is planned. Avoid sending sensitive identity information to someone who contacts you through an unfamiliar number.
+
+## When the Daraz package is late
+
+Compare the current date with the end of the delivery window. If the parcel is still within that window, note its last movement and the date you plan to check again. If the window has passed, open the affected package and contact support with the order ID, item name and last event.
+
+For example, “The delivery estimate for the blue headphones ended on Tuesday. The last visible event was arrival at the local facility on Monday evening. The notebook in the same order arrived separately. Please check the package containing the headphones and confirm the next action.”
+
+This gives an agent a specific package to investigate. Keep the conversation reference and any revised estimate. If the same issue continues, follow up with that reference and the latest event instead of sending several unrelated messages.
+
+### A failed attempt at the correct address
+
+Check whether the courier could enter the building, reach the phone or collect the amount due. Ask the person at reception if a rider arrived at the recorded time. If the address lacks a block or unit number, tell support what is missing and ask whether the instruction can be passed to the delivery team.
+
+If the status changes to return, confirm whether a further visit is possible before arranging to wait at home. A return movement can lead to a refund or a new purchase depending on the order and current marketplace rules. Read the options in your own account.
+
+## Delivered in the app but missing at the door
+
+Check with other people at the address and compare the recorded time with any delivery register. A family member may have received an item without recognizing the seller name. Match the label on the bag with the package reference before closing your enquiry.
+
+If the parcel cannot be located, report the disputed handover through Daraz promptly. Request the available delivery evidence and keep a screenshot of the relevant event. If an external carrier is listed, provide its reference as well. Keep the marketplace dispute open according to the instructions in the app until the issue is resolved.
+
+### A damaged or different item
+
+Keep the shipping label, outer bag, packing material and product packaging. Photograph the condition of the delivery and the item you received. Compare the model, colour, size or quantity against the order details. Choose the issue that describes the actual problem when opening a return request.
+
+Check the eligibility and deadline shown for that item. Different product categories can have different return requirements. Avoid discarding accessories or removing identifying labels until you know what must go back. Share evidence only through the verified order or support channel.
+
+## Checking COD, prepaid purchases and refund progress
+
+For a cash on delivery order, compare the amount shown for the arriving package with the amount the rider requests. A voucher or shipping discount may affect the balance. For split orders, look at the amount allocated to each package. Keep proof of any payment already made.
+
+If you prepaid and someone asks for another full payment, pause the handover and contact Daraz using the app. Never give a caller your banking password or payment verification code. A message containing your name and order amount is not enough to establish who sent it.
+
+### Following a return pickup
+
+Open the return request for the affected item. Check whether you selected pickup or drop-off and which reference you must show. Keep the handover receipt, along with the date and number of items returned. Track the return separately from the original delivery.
+
+A pickup event and a refund approval are different milestones. Check whether the return reached the receiving facility and whether the marketplace has completed its review. If the refund shows as issued but the money is missing, use the refund reference and original payment method when contacting support or the bank.
+
+### A message for support in Roman Urdu
+
+“Mere order mein do alag parcels hain. Pehla mil gaya hai lekin doosre ki delivery ki tareekh guzar gayi hai. Kya aap doosre parcel ka aakhri scan aur agli delivery ka waqt check kar sakte hain?”
+
+Add the item name and order reference in the private support conversation. If the agent provides another date, save that reply alongside the original estimate. When helping someone else, ask them to open their own account and read the package details. They should never need to send you their password or a login code.
+
+## Tracking a Daraz gift for someone in another city
+
+Agree who will watch the order and who will receive it. The person who placed the order can check the account for updates. The recipient can confirm access to the building, local office hours and whether the parcel reached the right person. Tell them in advance whether any payment is due.
+
+When the gift is part of a larger purchase, open the correct package before forwarding an update. A cropped message giving the expected day and carrier is often enough. Remove the price of other purchases, full addresses and private transaction information. The recipient does not need access to your Daraz login to confirm that a parcel has arrived.
+
+### When delivery dates overlap with travel
+
+If the recipient will be away, check the options offered for that particular order before asking someone else to receive it. An alternative recipient may need to meet specific conditions. Confirm those through the official channel. If delivery has already been attempted, check for new instructions and the next appointment before making another arrangement.
+
+For an item sent to an office, confirm that security accepts personal parcels. Provide the correct desk or department when contacting support. A rider can reach the right street while still being unable to hand over a package at a restricted entrance. A clear description of that restriction helps support determine the next available step.

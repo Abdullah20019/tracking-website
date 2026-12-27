@@ -10,7 +10,13 @@ export function readGuide() {
       node.textContent,
   ).join("\n");
 }
-export function FieldGuide({ name }: { name: string }) {
+export function FieldGuide({
+  name,
+  backTo = "#track",
+}: {
+  name: string;
+  backTo?: string;
+}) {
   const blocks = React.useContext(GuideText).split("\n").filter(Boolean);
   return (
     <div id="field-guide">
@@ -37,7 +43,9 @@ export function FieldGuide({ name }: { name: string }) {
           ),
         )}
       </article>
-      <a href="#track">Back to {name} tracking ↑</a>
+      <a href={backTo}>
+        {backTo === "#track" ? "Back to tracking" : "Back to guide"} ↑
+      </a>
     </div>
   );
 }

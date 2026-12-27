@@ -1,0 +1,99 @@
+## Start with the parcel that actually left the shop
+
+A Call Courier receipt, a PostEx notification and a store order number can all appear in the same conversation. The easiest way to identify the right one is to ask the shop which label was on the bag when the courier collected it. A label printed during packing can be replaced before collection. Your first message may still contain the earlier reference.
+
+For a recent purchase, open the dispatch details for the individual item. Look for the courier name, the date of handover and the number next to the barcode. Put those three details together before trying a lookup. If the seller identifies PostEx as the active carrier, use its shipment number in the form above. If the seller has only a Call Courier record, ask which service can retrieve that booking.
+
+### A practical check for an old Call Courier receipt
+
+Read the date of posting and the destination district. Identify who paid for the shipment. A shop booking on a merchant account may have access to an archive that a recipient cannot see. A person who posted the item at a counter may instead have a paper receipt. Ask the person who made the booking for the complete reference and any later change.
+
+Do not add digits, remove a prefix or try adjacent numbers to force a match. Even a successful result could belong to an unrelated package. If you see a journey that does not fit your order, stop and confirm the booking with the shipper. Avoid sharing a screenshot of another person’s shipment.
+
+## Tracking an order after a carrier change
+
+Consider a clothing store that prepares a label on Monday. The buyer asks for delivery to a different district before the pickup. The store cancels the first label and records a new shipment on Tuesday. A dispatch email generated on Monday might still be the first result in the buyer’s inbox.
+
+Ask the merchant to check the outgoing register for Tuesday and compare the number in that entry with the number on the bag. If the newer booking is a PostEx shipment, enter it above. Keep the original Call Courier number in your order notes in case support needs to find the cancelled transaction.
+
+### Two bags, one shopping cart
+
+If a shop sends shoes from one warehouse and accessories from another, each package can have a different courier. A delivery scan on one reference proves little about the other. Ask the shop to identify the items, amount due and active carrier for each bag. Mark each item as received only after comparing the contents with the corresponding invoice.
+
+For a delayed second bag, quote its own number when contacting the store. Tell the agent which product has already arrived. Otherwise the agent may open the completed shipment and conclude that the order is finished.
+
+## What a tracking result can tell you
+
+The timeline shows events recorded by the carrier. Read the newest event alongside the one before it. An arrival at a station followed by departure indicates movement through that facility. A booking followed by no collection event needs a different enquiry. Ask the seller when the package was physically handed over.
+
+### No record found
+
+Check whether the number came from a courier message or the store checkout. If an image was copied using a phone, compare the first and last digits against the original. A line break can cause the phone to capture part of another field. If the active PostEx reference is correct, try the official page and ask the seller for evidence of pickup.
+
+A missing result for a historical Call Courier reference does not establish that the item was lost. The public tracker may not serve that record. For an older transaction, use the original booking date and seller details to request a manual search. Ask what documentation is still available before relying on a public history for a claim.
+
+### Service unavailable
+
+An unavailable lookup means the current request could not be completed. Follow the official link, or contact the seller if the enquiry concerns a deadline. Record when the lookup failed. Avoid submitting the same number repeatedly while waiting for the carrier to respond.
+
+### Booked or in transit
+
+A booking can precede collection. Once a physical scan appears, compare the location with the dispatch city. An order from a shop based in Lahore might start its journey at a supplier’s warehouse in another city. Confirm the destination printed on the label before deciding the parcel went the wrong way.
+
+### Delivery attempted
+
+Check the attempt time against missed calls and any gate log. A rider may have reached a business after reception closed. Ask the store whether a new attempt requires corrected hours, an alternate entrance or approval from the booking account. A follow-up request is useful evidence of contact but does not guarantee that a rider has already been assigned.
+
+## Check the cash on delivery amount before paying
+
+When a merchant changes booking systems, ask whether any advance payment was transferred to the replacement invoice. Compare the final total with the collection amount on the active label. If a balance looks wrong, contact the shop through the original order channel before handing over cash.
+
+For example, a customer agrees to Rs 3,200 including delivery and pays a Rs 700 deposit. With no later adjustment, the remaining amount is Rs 2,500. A replacement label asking for Rs 3,200 is a reason to check the deposit entry. Give the seller the payment date and transaction reference privately. Keep your bank login and verification codes to yourself.
+
+### A second delivery appears after payment
+
+Look at both CNs and the item description. A merchant may have sent a replacement while the first package was still travelling. If you have already paid and received the item, contact the merchant before accepting another parcel. Ask which package should be returned and whether a replacement was authorized.
+
+Keep the first receipt and any written instruction about the second booking. If a family member receives orders for you, tell them the amount expected on each active CN. This is especially important when a store uses a warehouse name that differs from the brand on its website.
+
+## How to dispute a delivered status
+
+First establish who could have accepted the bag. Check reception, a guard desk or another member of the household. Use the recorded time to narrow the enquiry. If a package is found, compare the last few digits of the label with the reference you are checking.
+
+If nobody recognizes the handover, contact the seller promptly. Ask the booking party to request delivery evidence for the active CN. Describe the entrance, date and expected recipient without publishing private information. Keep a screenshot of the disputed event and a note of the complaint reference.
+
+### A message you can send to the merchant
+
+“My order confirmation mentions Call Courier. Your team later sent a PostEx reference. The current result shows delivery on Wednesday afternoon, but reception has no record of the package. Please confirm which label was collected and request proof of handover for that booking.”
+
+Include the two references in the private ticket. Ask when to expect the next response. If the purchase was through a marketplace, check its dispute deadline while the carrier investigates. A courier enquiry may run on a different timetable from the marketplace claim.
+
+## Following a return, refund or replacement
+
+A completed delivery history can remain visible long after a return is arranged. Ask whether the return has its own pickup number. Keep the collection receipt and note which items went back. A pickup event establishes that goods were collected. The seller may need a warehouse receipt or inspection before approving the next step.
+
+For a replacement, ask for a new dispatch message. Check the destination carefully if an address problem caused the first return. A second shipment with the old instructions can repeat the original problem. Confirm whether the replacement has a balance due before it leaves the store.
+
+### Keeping the records straight
+
+Maintain a short private list with one row for the original order, one for the return and one for any replacement. For each row write the courier, CN, date and expected action. Mark a superseded label as cancelled only when the booking party confirms it. This gives support a clear account of what happened even when several numbers appear in one conversation.
+
+## Checking a batch of former Call Courier orders
+
+For sellers reviewing older orders, group references by the system in which they were booked. Separate archived shipments from active PostEx bookings. Keep the original order IDs as text so a spreadsheet cannot drop leading zeros. Remove cancelled labels and duplicates before sending a group of active references to the bulk form.
+
+When a result appears, match it to the correct reference rather than the order in which the cards load. Flag a returned item for the warehouse, a payment difference for finance and an address issue for customer support. An empty lookup for an old receipt belongs in a separate archive enquiry.
+
+### A short question in Roman Urdu
+
+“Meri purani raseed par Call Courier likha hai. Kya aap bata sakte hain ke parcel kis courier ne uthaya tha aur ab kaunsa tracking number istemal karna hai? Agar nayi booking hui hai to uski tareekh aur number bhej dein.”
+
+Ask for a reply in the original order conversation. If a new reference arrives, compare it with the item and delivery city before sharing it with the recipient. Give the recipient the confirmed carrier name and the number they actually need. Keep cancelled references in your own records so they cannot be mistaken for another delivery.
+
+## When the original store has stopped trading
+
+Start with the order confirmation and the receipt you received at the time of dispatch. Save the name under which the seller booked the parcel. A warehouse or distributor name may be more useful to the carrier than the name displayed on an old social media page.
+
+If the order came through a marketplace, use its support process to request the dispatch record. Give the purchase date and the item reference. Ask whether an archived proof of collection or delivery is available for the consignment in question. The availability of historical information depends on the records retained by the parties involved.
+
+When money is at stake, record what each party has confirmed in writing. Check any time limits with the marketplace or payment provider promptly. A public lookup that cannot retrieve a historical shipment is inconclusive. Keep that distinction clear when you describe the evidence in a payment dispute.
