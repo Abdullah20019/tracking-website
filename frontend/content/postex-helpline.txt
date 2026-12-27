@@ -35,3 +35,7 @@ Ask the store whether the booking was amended or replaced. If a replacement labe
 If the problem began after a move, check that the merchant updated the shipment itself. Editing the saved address in a shopping account may affect future checkouts only. Ask for confirmation of the change before arranging for someone to receive the goods in another city.
 
 Keep the revised estimate with the support reply. If the next event still shows the original destination, follow up with that case reference and the new timestamp.
+
+## Sample message for an address correction
+
+“My order still shows the old delivery area after the store confirmed a change on Monday. Can you check which area is on the active waybill and whether the sender needs to approve a reroute?” Add the shipment reference only in a private support channel.

@@ -1,8 +1,9 @@
-import { guides } from "../src/guides";
+import { newPage } from "../src/updates";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { pages } from "../src/pages";
 import { carriers, site, redirects } from "../src/data";
+import { guides } from "../src/guides";
 const map = fs.readFileSync("dist/sitemap.xml", "utf8");
 const paths = new Set(pages.map((x) => x.path));
 assert.equal(paths.size, pages.length);
@@ -29,7 +30,11 @@ for (const { path } of pages) {
   const data = JSON.parse(
     html.match(/application\/ld\+json">(.+?)<\/script>/)![1],
   );
-  if (path === "/" || carriers.some((c) => c.path === path)) {
+  if (
+    path === "/" ||
+    carriers.some((c) => c.path === path) ||
+    guides.some((g) => g.path === path)
+  ) {
     const article = html
       .split("<main>")[1]
       .split("</main>")[0]
@@ -39,8 +44,10 @@ for (const { path } of pages) {
     const count =
       article.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
     console.log(path, count, "words");
+    const isGuide = guides.some((g) => g.path === path);
     assert(
-      count >= 2000 && count <= 2500,
+      count >= (newPage(path) && !path.endsWith("-tracking") ? 900 : 2000) &&
+        count <= (isGuide ? 2900 : 2500),
       path + " outside editorial word range",
     );
     assert(html.includes('id="field-guide"'));

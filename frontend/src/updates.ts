@@ -1,10 +1,11 @@
+import { guides } from "./guides";
 import { additions } from "./topics";
 import { carriers } from "./data";
 export const newPage = (path: string) => additions.find((g) => g.path === path);
 export const guideFile = (path: string) =>
   path === "/"
     ? "home"
-    : newPage(path)
+    : guides.some((g) => g.path === path)
       ? path.slice(1)
       : carriers.find((c) => c.path === path)?.id;
 export const published = (path: string) =>

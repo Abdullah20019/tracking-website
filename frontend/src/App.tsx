@@ -462,12 +462,18 @@ function Content({ page }: { page: Page }) {
                   PakTrack · Updated {modified(path)} ·{" "}
                   <a href="/editorial-policy">Editorial policy</a>
                 </small>
-                {related && (!extra || path === "/call-courier-tracking") && (
-                  <>
-                    <h2>Check a {related.name} shipment</h2>
-                    <Tracker carrier={related} />
-                  </>
-                )}
+                {(!extra || path === "/call-courier-tracking") &&
+                  (related ? (
+                    <>
+                      <h2>Check a {related.name} shipment</h2>
+                      <Tracker carrier={related} />
+                    </>
+                  ) : (
+                    <>
+                      <h2>Check a parcel</h2>
+                      <Tracker />
+                    </>
+                  ))}
                 <h2>{g.q1}</h2>
                 <p>{g.a1}</p>
                 <h2>{g.q2}</h2>
@@ -486,6 +492,7 @@ function Content({ page }: { page: Page }) {
                   <>
                     <h2>{scenarios[g.path.slice(1)][0]}</h2>
                     <p>{scenarios[g.path.slice(1)][1]}</p>
+                    <FieldGuide name={related?.name || "parcel"} />
                   </>
                 )}
                 {related && <Facts c={related} />}

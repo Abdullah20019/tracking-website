@@ -33,3 +33,7 @@ If one credit covers several orders, keep the statement reference next to each c
 Suppose twelve shipments leave the shop together. Nine reach buyers, one has a recorded refusal and two remain in transit. Record nine deliveries as complete, one refusal for the returns team and two pending movements. Treat the two pending shipments as open until a newer event resolves them.
 
 Use the same pickup group when comparing outcomes over time. A statement covering several booking days can include credits from earlier sales. Check the active CN on each line before concluding that a payment is missing. Keep the date you last reconciled the group so a second person can continue the work without counting a credit twice.
+
+## When one buyer has two open orders
+
+Print each order’s collection amount beside its shipment reference on your packing list. If the buyer cancels one item after dispatch, identify the affected parcel by its label before requesting a return. Check both entries separately at settlement so a payment for the retained order stays matched to the correct invoice.
