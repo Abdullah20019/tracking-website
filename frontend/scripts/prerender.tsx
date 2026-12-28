@@ -128,8 +128,7 @@ for (const page of [...pages, missing, widget]) {
       .replace("</head>", () => head + "</head>"),
   );
 }
-fs.writeFileSync(
-  "dist/sitemap.xml",
+const sitemapXml =
   '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
     pages
       .map(
@@ -142,13 +141,14 @@ fs.writeFileSync(
           "</lastmod></url>",
       )
       .join("") +
-    "</urlset>",
-);
+    "</urlset>";
+fs.writeFileSync("dist/sitemap.xml", sitemapXml);
+fs.writeFileSync("dist/sitemap2.xml", sitemapXml);
 fs.writeFileSync(
   "dist/robots.txt",
   "User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: " +
     site +
-    "/sitemap.xml\n",
+    "/sitemap.xml\nSitemap: " + site + "/sitemap2.xml\n",
 );
 fs.writeFileSync(
   "dist/_redirects",
